@@ -162,7 +162,7 @@
         renderBlock();
     });
 
-    var DOODLE = "You found the die doodle. Chip designers really do hide tiny drawings in silicon. Mine is a rock, because that's where every chip starts.";
+    var DOODLE = "You found the die doodle. Chip designers really do hide tiny drawings in silicon. Mine is a little stone, because that's where every chip starts.";
     doc.addEventListener('chip:doodle', function () { toast(DOODLE, 7000); });
     var doodleBtn = $('[data-doodle]');
     if (doodleBtn) doodleBtn.addEventListener('click', function () { toast(DOODLE, 7000); });
@@ -366,7 +366,7 @@
                 autoplay.raf = requestAnimationFrame(step);
             } else {
                 cancelAutoplay();
-                toast("And that's how a rock learns to think.", 4200);
+                toast("And that's how a stone learns to think.", 4200);
             }
         })(t0);
     }
