@@ -293,12 +293,15 @@
     loadStats();
 
     /* ---------- email ---------- */
+    var copies = 0;
     $$('[data-copy]').forEach(function (btn) {
         var status = btn.parentElement.querySelector('.copy-status');
         btn.addEventListener('click', function () {
             var text = btn.dataset.copy;
             var done = function () {
-                if (status) status.textContent = 'Copied';
+                var lines = ['Copied', 'Copied again', 'Still copied', "Yes, it's definitely copied"];
+                copies = Math.min(copies + 1, lines.length);
+                if (status) status.textContent = lines[copies - 1];
                 setTimeout(function () { if (status) status.textContent = ''; }, 2200);
             };
             if (navigator.clipboard && window.isSecureContext) {
@@ -347,6 +350,94 @@
             }).then(function () { sendBtn.disabled = false; });
         });
     }
+
+
+    /* ---------- translate ---------- */
+    var SCRAMBLE = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+    function scrambleTo(el, text) {
+        if (reduceMotion) { el.textContent = text; return; }
+        var total = 22;
+        var n = 0;
+        (function tick() {
+            n++;
+            var shown = Math.floor((n / total) * text.length);
+            var out = '';
+            for (var i = 0; i < text.length; i++) {
+                var c = text.charAt(i);
+                out += i < shown || c === ' ' ? c : SCRAMBLE.charAt(Math.floor(Math.random() * SCRAMBLE.length));
+            }
+            el.textContent = out;
+            if (n < total) requestAnimationFrame(tick);
+            else el.textContent = text;
+        })();
+    }
+    $$('[data-translate-target]').forEach(function (btn) {
+        var el = doc.getElementById(btn.dataset.translateTarget);
+        if (!el) return;
+        var original = el.textContent;
+        var english = el.dataset.en;
+        var label = $('span', btn);
+        btn.addEventListener('click', function () {
+            var on = btn.getAttribute('aria-pressed') !== 'true';
+            btn.setAttribute('aria-pressed', String(on));
+            el.setAttribute('lang', on ? 'en' : 'ur-Latn');
+            label.textContent = on ? 'Original' : 'Translate';
+            scrambleTo(el, on ? english : original);
+        });
+    });
+
+    /* ---------- little things ---------- */
+
+    // what time it is in Karak, and what I'm probably doing
+    var clock = $('[data-karak-time]');
+    function tickClock() {
+        if (!clock || !window.Intl) return;
+        try {
+            var now = new Date();
+            var time = new Intl.DateTimeFormat('en-GB', { hour: 'numeric', minute: '2-digit', hour12: true, timeZone: 'Asia/Karachi' }).format(now);
+            var hour = Number(new Intl.DateTimeFormat('en-GB', { hour: 'numeric', hour12: false, timeZone: 'Asia/Karachi' }).format(now));
+            var mood = hour < 6 ? "I'm probably asleep. Probably."
+                : hour < 12 ? 'Morning here, a good time to say hi.'
+                : hour < 18 ? "I'm probably building something."
+                : hour < 22 ? "I'm probably editing a video."
+                : "I'm probably still at the laptop.";
+            clock.textContent = "It's " + time.replace(' ', ' ') + ' in Karak, Pakistan. ' + mood;
+        } catch (err) { /* keep the static line */ }
+    }
+    tickClock();
+    setInterval(tickClock, 30000);
+
+    // the tab notices when you leave
+    var pageTitle = doc.title;
+    var backTimer;
+    doc.addEventListener('visibilitychange', function () {
+        clearTimeout(backTimer);
+        if (doc.hidden) {
+            doc.title = 'Come back, I was mid-sentence';
+        } else {
+            doc.title = 'Oh, hi again';
+            backTimer = setTimeout(function () { doc.title = pageTitle; }, 1800);
+        }
+    });
+
+    // too many clicks on my face
+    doc.addEventListener('portrait:dizzy', function () {
+        toast('Okay, okay. My face needs a minute.', 3200);
+    });
+
+    // spinning the 3D thing too hard
+    var SPIN = [
+        "It's a stone. It doesn't mind.",
+        "It's a stone. It doesn't mind.",
+        "Careful, that's 99.9999999% pure.",
+        'Easy. A wafer like that costs about as much as a car.',
+        'Careful, there are billions of transistors on there.',
+        "Spinning it won't make it any faster.",
+    ];
+    doc.addEventListener('chip:spin', function (e) {
+        var s = Math.max(0, Math.min(5, (e.detail && e.detail.stage) || 0));
+        toast(SPIN[s], 3400);
+    });
 
     /* ---------- secrets ---------- */
     var autoplay = null;
@@ -416,6 +507,10 @@
         if (e.metaKey || e.ctrlKey || e.altKey) return;
         if (t && (t.isContentEditable || /^(input|textarea|select)$/i.test(t.tagName))) return;
         var k = (e.key || '').toLowerCase();
+        if (k === '?') {
+            toast('A few things to try: double-click my face, type “patthar”, look for the doodle on the finished chip, or the Konami code.', 7000);
+            return;
+        }
         keys.push(k);
         if (keys.length > KONAMI.length) keys.shift();
         if (keys.join(',') === KONAMI.join(',')) {

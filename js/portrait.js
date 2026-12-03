@@ -92,9 +92,17 @@
         });
         canvas.addEventListener('pointerleave', function () { pointer.on = false; wake(); });
         canvas.addEventListener('pointercancel', function () { pointer.on = false; wake(); });
+        var taps = [];
         canvas.addEventListener('pointerdown', function (e) {
             var p = local(e);
             ripple(p.x, p.y);
+            var now = Date.now();
+            taps.push(now);
+            taps = taps.filter(function (t) { return now - t < 2500; });
+            if (taps.length >= 8) {
+                taps = [];
+                document.dispatchEvent(new CustomEvent('portrait:dizzy'));
+            }
         });
     }
     canvas.addEventListener('dblclick', function (e) {

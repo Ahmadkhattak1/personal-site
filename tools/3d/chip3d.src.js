@@ -359,6 +359,8 @@ function start(story, canvas) {
     let downY = 0;
     let hovered = null;
     let sNow = 0;
+    let spin = 0;
+    let lastSpinNote = -Infinity;
 
     function emit(name, detail) {
         document.dispatchEvent(new CustomEvent(name, { detail }));
@@ -390,7 +392,14 @@ function start(story, canvas) {
     });
     canvas.addEventListener('pointermove', (e) => {
         if (dragging) {
-            yaw += (e.clientX - lastX) * 0.008;
+            const turn = (e.clientX - lastX) * 0.008;
+            yaw += turn;
+            spin += Math.abs(turn);
+            if (spin > 7 && performance.now() - lastSpinNote > 9000) {
+                lastSpinNote = performance.now();
+                spin = 0;
+                emit('chip:spin', { stage: Math.round(sNow) });
+            }
             if (e.pointerType === 'mouse') pitch = clamp(pitch + (e.clientY - lastY) * 0.004, -0.35, 0.35);
             lastX = e.clientX;
             lastY = e.clientY;
@@ -479,6 +488,7 @@ function start(story, canvas) {
         time += dt;
 
         sNow += (target - sNow) * (1 - Math.exp(-dt * 6));
+        spin *= Math.exp(-dt * 0.6);
         const s = dwell(sNow);
 
         // idle return to a good viewing angle after the visitor lets go

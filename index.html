@@ -45,8 +45,8 @@
     <link rel="preload" href="public/fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="public/fonts/ibm-plex-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="icon" href="public/favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="styles/main.css?v=20261203b">
-    <link rel="stylesheet" href="styles/site.css?v=20261203d">
+    <link rel="stylesheet" href="styles/main.css?v=20261203e">
+    <link rel="stylesheet" href="styles/site.css?v=20261203e">
     <script>
         (function (d) {
             var h = d.documentElement, flat = false;
@@ -112,7 +112,8 @@
                 <div class="wrap story-grid">
                     <div class="story-copy">
                         <div class="beat beat--intro is-active" data-beat="0">
-                            <h2 id="series-story-title" class="beat-title beat-title--series">Patthar se Processor Tak</h2>
+                            <h2 id="series-story-title" class="beat-title beat-title--series" lang="ur-Latn" data-en="From Stone to a Processor">Patthar se Processor Tak</h2>
+                            <button class="translate-btn" type="button" aria-pressed="false" data-translate-target="series-story-title"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.87 15.07l-2.54-2.51.03-.03c1.74-1.94 2.98-4.17 3.71-6.53H17V4h-7V2H8v2H1v1.99h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11.76-2.04zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2l-4.5-12zm-2.62 7l1.62-4.33L19.12 17h-3.24z"/></svg><span>Translate</span></button>
                             <p class="beat-text">How a stone becomes the chip in your phone. It's my series on AYK On Tech; here's the short version in five steps.</p>
                             <p class="scroll-hint"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6" /></svg>Keep scrolling to turn the stone into a processor.</p>
                         </div>
@@ -240,7 +241,8 @@
                 <div class="series-head">
                     <div class="series-intro">
                         <h2 id="series-title">Watch all eleven parts</h2>
-                        <p class="series-sub">Patthar se Processor Tak: how humans taught a stone to think, from raw silicon to the chip in your phone.</p>
+                        <p class="series-name-line"><span class="series-name" id="series-name" lang="ur-Latn" data-en="From Stone to a Processor">Patthar se Processor Tak</span> <button class="translate-btn translate-btn--small" type="button" aria-pressed="false" data-translate-target="series-name"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.87 15.07l-2.54-2.51.03-.03c1.74-1.94 2.98-4.17 3.71-6.53H17V4h-7V2H8v2H1v1.99h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11.76-2.04zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2l-4.5-12zm-2.62 7l1.62-4.33L19.12 17h-3.24z"/></svg><span>Translate</span></button></p>
+                        <p class="series-sub">How humans taught a stone to think, from raw silicon to the chip in your phone.</p>
                         <p>I started AYK On Tech to help people understand technology itself, not to unbox gadgets. I speak English fluently, but I record in Urdu, the language most of my audience speaks, and keep every word on screen in English so the videos still work when YouTube dubs them.</p>
                     </div>
                     <div class="series-side">
@@ -531,7 +533,7 @@
                     </div>
                     <label class="field">
                         <span class="field-label">Message</span>
-                        <textarea name="message" rows="5" required></textarea>
+                        <textarea name="message" rows="5" required placeholder="Say hi, pitch a role, or tell me which part of the series you liked."></textarea>
                     </label>
                     <div class="form-foot">
                         <button class="btn btn-solid" type="submit">Send message</button>
@@ -544,17 +546,17 @@
 
     <footer class="foot">
         <div class="wrap foot-inner">
-            <p>Ahmad Yaseen, Karak, Pakistan</p>
+            <p class="foot-time" data-karak-time>Ahmad Yaseen, Karak, Pakistan</p>
             <p class="foot-links"><a href="/journey.html">Journey</a></p>
-            <p class="foot-secret">This page has a few secrets.</p>
+            <p class="foot-secret">This page has a few secrets. Press ? for a hint.</p>
         </div>
     </footer>
 
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-    <script src="js/portrait.js?v=20261203b" defer></script>
-    <script src="js/site.js?v=20261203d" defer></script>
-    <script type="module" src="js/chip3d.js?v=20261203b"></script>
+    <script src="js/portrait.js?v=20261203e" defer></script>
+    <script src="js/site.js?v=20261203e" defer></script>
+    <script type="module" src="js/chip3d.js?v=20261203e"></script>
 </body>
 
 </html>

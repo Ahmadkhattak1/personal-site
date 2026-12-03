@@ -1718,3 +1718,72 @@ h2,
 .reach-intro span {
     max-width: 44ch;
 }
+
+/* ============================================
+   TRANSLATE
+   ============================================ */
+.translate-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    margin-top: 14px;
+    min-height: 32px;
+    padding: 0 12px 0 10px;
+    border: 1px solid var(--line-strong);
+    border-radius: 999px;
+    background: var(--surface);
+    color: var(--ink-2);
+    font-size: 0.85rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: border-color var(--transition-fast), color var(--transition-fast), background var(--transition-fast);
+}
+
+.translate-btn svg {
+    width: 16px;
+    height: 16px;
+    fill: var(--teal-deep);
+}
+
+.translate-btn:hover {
+    border-color: var(--teal);
+    color: var(--ink);
+}
+
+.translate-btn[aria-pressed="true"] {
+    background: var(--teal-wash);
+    border-color: var(--teal);
+    color: var(--teal-ink);
+}
+
+.translate-btn--small {
+    margin: 0 0 0 8px;
+    min-height: 28px;
+    font-size: 0.8rem;
+    vertical-align: middle;
+}
+
+.series-name-line {
+    margin: 16px 0 4px;
+    color: var(--ink);
+    font-weight: 600;
+    font-size: 1.05rem;
+}
+
+.series-head .series-sub {
+    margin-top: 6px;
+}
+
+.foot-time {
+    max-width: 52ch;
+}
+
+@media (max-width: 900px) {
+    .translate-btn {
+        margin-top: 10px;
+    }
+
+    .translate-btn--small {
+        margin-top: 0;
+    }
+}
