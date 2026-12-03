@@ -420,7 +420,8 @@
             'Hi, you opened DevTools. A few things to try on this page:\n' +
             '  - type "patthar" anywhere\n' +
             '  - the Konami code\n' +
-            '  - look closely at the bottom-right corner of the chip\n\n' +
+            '  - look closely at the bottom-right corner of the chip\n' +
+            '  - double-click the portrait at the top\n\n' +
             'Found a bug or a security issue? hi@ahmadyaseen.com\n' +
             '(details in /.well-known/security.txt)'
         );

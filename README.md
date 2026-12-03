@@ -6,7 +6,7 @@ Personal site of Ahmad Yaseen: cloud engineer, SaaS builder, and tech content cr
 
 ## Structure
 
-- `index.html`: home page. A 3D story (a rock becomes a processor as you scroll, and the finished chip's blocks are my roles), the Patthar se Processor Tak episodes, projects, contact
+- `index.html`: home page. A halftone portrait hero (`js/portrait.js`: dots move out of the cursor's way, a click ripples, a double-click redraws it in characters), then a 3D story (a rock becomes a processor as you scroll, and the finished chip's blocks are my roles), the Patthar se Processor Tak episodes, projects, contact
 - `js/site.js`: home page behaviour (story steps, chip blocks, episodes, live numbers, contact form, easter eggs)
 - `js/chip3d.js`: the bundled 3D scene; source and build steps in `tools/3d/`
 - `netlify/functions/stats.mjs`: live YouTube and Instagram numbers at `/api/stats` (needs `YOUTUBE_API_KEY` and `IG_ACCESS_TOKEN` set in Netlify)
