@@ -14,7 +14,16 @@
     const greetingEl = document.getElementById('splashGreeting');
     const greetingNextEl = document.getElementById('splashGreetingNext');
 
-    if (splashScreen && greetingEl && greetingNextEl) {
+    // Play the greeting splash once per browser session, not on every page load.
+    let splashSeen = false;
+    try {
+        splashSeen = sessionStorage.getItem('splashSeen') === '1';
+        sessionStorage.setItem('splashSeen', '1');
+    } catch (e) { /* storage unavailable: just show the splash */ }
+
+    if (splashScreen && splashSeen) {
+        splashScreen.remove();
+    } else if (splashScreen && greetingEl && greetingNextEl) {
         document.body.classList.add('splash-active');
 
         let currentIndex = 0;
@@ -92,8 +101,30 @@
 
     const contactSurface = document.getElementById('contactSurface');
 
-    if (contactSurface && window.THREE) {
-        initContactDottedSurface(contactSurface, window.THREE);
+    // Three.js is ~600 KB, so it is only fetched when the contact section gets close.
+    if (contactSurface) {
+        const loadThree = () => {
+            if (window.THREE) {
+                initContactDottedSurface(contactSurface, window.THREE);
+                return;
+            }
+            const script = document.createElement('script');
+            script.src = 'https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js';
+            script.async = true;
+            script.onload = () => window.THREE && initContactDottedSurface(contactSurface, window.THREE);
+            document.head.appendChild(script);
+        };
+        if ('IntersectionObserver' in window) {
+            const observer = new IntersectionObserver((entries) => {
+                if (entries.some((entry) => entry.isIntersecting)) {
+                    observer.disconnect();
+                    loadThree();
+                }
+            }, { rootMargin: '600px 0px' });
+            observer.observe(contactSurface);
+        } else {
+            loadThree();
+        }
     }
 
     function initHeroContour(canvas) {

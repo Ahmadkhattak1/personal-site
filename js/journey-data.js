@@ -14,7 +14,7 @@ const JOURNEY_DATA = {
         description: "Cloud engineer with a full-stack SaaS background, building and operating products across application code, deployment, infrastructure, and production workflows.",
         email: "hi@ahmadyaseen.com",
         location: "Pakistan",
-        profileImage: "public/profile.png",
+        profileImage: "public/profile.webp",
         status: "Currently open for freelance work.",
         github: "https://github.com/ahmadkhattak1",
         githubUsername: "ahmadkhattak1",
@@ -89,7 +89,7 @@ const JOURNEY_DATA = {
             tagline: "Cloud-native hosting and management platform for OpenClaw and Hermes Agent workflows.",
             description: "Managed AI assistant platform spanning user onboarding, compute provisioning, agent runtimes, deployment, and production operations.",
             url: "https://clawpilot.app",
-            screenshot: "public/projects/screenshots/clawpilot-hero-page.png",
+            screenshot: "public/projects/screenshots/clawpilot-hero-page.webp",
             logo: "public/projects/Clawpilot.svg",
             features: [
                 "Managed compute provisioning for user agent environments",
@@ -151,6 +151,20 @@ const JOURNEY_DATA = {
             logo: "public/projects/ezmoji.png",
             description: "Browser extension for inserting emojis fast with aliases, shortcuts, and quick search.",
             tags: ["Browser Extension", "Productivity", "Emoji"]
+        },
+        {
+            name: "Awesome Downloader",
+            url: "https://github.com/Ahmadkhattak1/awesome-downloader",
+            logo: "public/projects/awesome-downloader.png",
+            description: "Open-source Windows download manager with parallel range downloads, pause/resume, scheduling, and browser video capture for Chrome, Edge, Brave, and Opera.",
+            tags: ["Open Source", "Electron", "Browser Extension", "FFmpeg"]
+        },
+        {
+            name: "AYK Teleprompter",
+            url: "https://github.com/Ahmadkhattak1/teleprompter-ios",
+            logo: "public/projects/ayk-teleprompter.png",
+            description: "iPhone teleprompter camera app with up to 4K 60 recording, manual exposure, focus and white balance, and a draggable, resizable script box.",
+            tags: ["iOS", "SwiftUI", "AVFoundation"]
         }
     ],
 
@@ -273,7 +287,7 @@ const JOURNEY_DATA = {
         siteUrl: "https://ahmadyaseen.com",
         siteTitle: "Ahmad Yaseen | Cloud Engineer & Full-Stack SaaS Builder",
         siteDescription: "Cloud engineer with a full-stack SaaS background building and operating products such as Stumbnail and ClawPilot across application code, infrastructure, deployment, and production workflows.",
-        ogImage: "https://ahmadyaseen.com/public/profile.png"
+        ogImage: "https://ahmadyaseen.com/public/profile-og.jpg"
     }
 };
 
@@ -288,7 +302,7 @@ const CV_DATA = {
         title: "Cloud Engineer & Full-Stack SaaS Builder",
         email: "hi@ahmadyaseen.com",
         location: "Pakistan",
-        profileImage: "public/profile.png",
+        profileImage: "public/profile.webp",
         github: "https://github.com/ahmadkhattak1",
         githubUsername: "ahmadkhattak1",
         linkedin: "https://www.linkedin.com/in/AhmadYKhattak/",
@@ -364,6 +378,18 @@ const CV_DATA = {
             url: "https://ezmoji.ahmadyaseen.com",
             description: "Browser extension for quick emoji insertion with aliases, shortcuts, and search.",
             tags: ["Browser Extension", "Productivity"]
+        },
+        {
+            name: "Awesome Downloader",
+            url: "https://github.com/Ahmadkhattak1/awesome-downloader",
+            description: "Open-source Windows download manager (Electron) with parallel range downloads, pause/resume, scheduling, and a browser extension that detects and captures media.",
+            tags: ["Open Source", "Electron", "Browser Extension"]
+        },
+        {
+            name: "AYK Teleprompter",
+            url: "https://github.com/Ahmadkhattak1/teleprompter-ios",
+            description: "SwiftUI and AVFoundation iPhone teleprompter camera app with 4K 60 HEVC/H.264 recording, pro camera controls, and JSON presets.",
+            tags: ["iOS", "SwiftUI", "AVFoundation"]
         }
     ],
     skills: {

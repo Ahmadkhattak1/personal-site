@@ -32,7 +32,7 @@
             </header>
 
             <figure class="article-figure article-figure--hero">
-                <img src="../public/blog/images/Highly-available-web-app/diagram.png" alt="Architecture diagram showing an AWS web application distributed across three Availability Zones" loading="eager">
+                <img src="../public/blog/images/Highly-available-web-app/diagram.webp" alt="Architecture diagram showing an AWS web application distributed across three Availability Zones" loading="eager">
                 <figcaption>The final architecture: public load balancing in front of private application servers.</figcaption>
             </figure>
 
@@ -64,8 +64,8 @@
                         <p>Instead of using the default VPC that AWS creates for every account, I created my own VPC. That gave me complete control over the networking and made the whole setup feel much closer to how things are usually built in production.</p>
                         <p>I also assigned my own CIDR block so I could create the subnets exactly the way I wanted.</p>
                         <div class="figure-grid">
-                            <figure class="article-figure"><img src="../public/blog/images/Highly-available-web-app/VPC.png" alt="AWS VPC configuration" loading="lazy"><figcaption>Creating a dedicated VPC.</figcaption></figure>
-                            <figure class="article-figure"><img src="../public/blog/images/Highly-available-web-app/VPC-CIDR-Block.png" alt="VPC CIDR block configuration" loading="lazy"><figcaption>Assigning the VPC CIDR block.</figcaption></figure>
+                            <figure class="article-figure"><img src="../public/blog/images/Highly-available-web-app/VPC.webp" alt="AWS VPC configuration" loading="lazy"><figcaption>Creating a dedicated VPC.</figcaption></figure>
+                            <figure class="article-figure"><img src="../public/blog/images/Highly-available-web-app/VPC-CIDR-Block.webp" alt="VPC CIDR block configuration" loading="lazy"><figcaption>Assigning the VPC CIDR block.</figcaption></figure>
                         </div>
                     </section>
 
@@ -77,7 +77,7 @@
                         <p>The public subnets are where internet-facing resources live.</p>
                         <p>The private subnets are where the EC2 instances run.</p>
                         <p>That way, even if one Availability Zone goes down, the application can continue serving traffic from the other two.</p>
-                        <figure class="article-figure"><img src="../public/blog/images/Highly-available-web-app/Subnets.png" alt="Three pairs of public and private subnets across Availability Zones" loading="lazy"><figcaption>Public and private subnets distributed across three Availability Zones.</figcaption></figure>
+                        <figure class="article-figure"><img src="../public/blog/images/Highly-available-web-app/Subnets.webp" alt="Three pairs of public and private subnets across Availability Zones" loading="lazy"><figcaption>Public and private subnets distributed across three Availability Zones.</figcaption></figure>
                     </section>
 
                     <section>
@@ -85,7 +85,7 @@
                         <p>The Application Load Balancer needs to receive requests from users on the internet.</p>
                         <p>To make that possible, I attached an Internet Gateway to the VPC.</p>
                         <p>That gives the public subnets a path to the internet.</p>
-                        <figure class="article-figure"><img src="../public/blog/images/Highly-available-web-app/Internet-Gateway.png" alt="Internet Gateway attached to the VPC" loading="lazy"><figcaption>The Internet Gateway provides the public edge of the VPC.</figcaption></figure>
+                        <figure class="article-figure"><img src="../public/blog/images/Highly-available-web-app/Internet-Gateway.webp" alt="Internet Gateway attached to the VPC" loading="lazy"><figcaption>The Internet Gateway provides the public edge of the VPC.</figcaption></figure>
                     </section>
 
                     <section>
@@ -95,12 +95,12 @@
                         <p>The private subnets don't have direct internet access. Instead, each private subnet uses its own route table that points to the NAT Gateway in the same Availability Zone.</p>
                         <p>This setup follows AWS best practices because every Availability Zone remains independent.</p>
                         <div class="figure-grid figure-grid--wide">
-                            <figure class="article-figure"><img src="../public/blog/images/Highly-available-web-app/public-rt.png" alt="Public route table routes" loading="lazy"><figcaption>Public route table.</figcaption></figure>
-                            <figure class="article-figure"><img src="../public/blog/images/Highly-available-web-app/Public-RT-Associations.png" alt="Public route table associations" loading="lazy"><figcaption>Public subnet associations.</figcaption></figure>
-                            <figure class="article-figure"><img src="../public/blog/images/Highly-available-web-app/private-rt-a.png" alt="Private route table routes" loading="lazy"><figcaption>Private route table.</figcaption></figure>
-                            <figure class="article-figure"><img src="../public/blog/images/Highly-available-web-app/private-rt-a-Association.png" alt="Private route table association" loading="lazy"><figcaption>Private subnet association.</figcaption></figure>
+                            <figure class="article-figure"><img src="../public/blog/images/Highly-available-web-app/public-rt.webp" alt="Public route table routes" loading="lazy"><figcaption>Public route table.</figcaption></figure>
+                            <figure class="article-figure"><img src="../public/blog/images/Highly-available-web-app/Public-RT-Associations.webp" alt="Public route table associations" loading="lazy"><figcaption>Public subnet associations.</figcaption></figure>
+                            <figure class="article-figure"><img src="../public/blog/images/Highly-available-web-app/private-rt-a.webp" alt="Private route table routes" loading="lazy"><figcaption>Private route table.</figcaption></figure>
+                            <figure class="article-figure"><img src="../public/blog/images/Highly-available-web-app/private-rt-a-Association.webp" alt="Private route table association" loading="lazy"><figcaption>Private subnet association.</figcaption></figure>
                         </div>
-                        <figure class="article-figure"><img src="../public/blog/images/Highly-available-web-app/All-Route-Tables.png" alt="All configured AWS route tables" loading="lazy"><figcaption>All route tables in the VPC.</figcaption></figure>
+                        <figure class="article-figure"><img src="../public/blog/images/Highly-available-web-app/All-Route-Tables.webp" alt="All configured AWS route tables" loading="lazy"><figcaption>All route tables in the VPC.</figcaption></figure>
                     </section>
 
                     <section>
@@ -110,7 +110,7 @@
                         <p>They still need internet access for things like downloading packages, installing updates, and communicating with AWS services.</p>
                         <p>To solve that, I created one NAT Gateway inside each public subnet.</p>
                         <p>Now every private subnet can access the internet without exposing the EC2 instances to incoming traffic.</p>
-                        <figure class="article-figure"><img src="../public/blog/images/Highly-available-web-app/all-3-nat-gateways.png" alt="Three NAT Gateways, one in each public subnet" loading="lazy"><figcaption>One NAT Gateway per Availability Zone keeps outbound access resilient.</figcaption></figure>
+                        <figure class="article-figure"><img src="../public/blog/images/Highly-available-web-app/all-3-nat-gateways.webp" alt="Three NAT Gateways, one in each public subnet" loading="lazy"><figcaption>One NAT Gateway per Availability Zone keeps outbound access resilient.</figcaption></figure>
                     </section>
 
                     <section>
@@ -122,10 +122,10 @@
                         <p>I also configured an IAM role so I could connect to the instances using AWS Systems Manager Session Manager instead of SSH.</p>
                         <p>That means there are no key pairs to manage and no need to leave port 22 open.</p>
                         <div class="figure-grid figure-grid--wide">
-                            <figure class="article-figure"><img src="../public/blog/images/Highly-available-web-app/Security-groups.png" alt="AWS security groups overview" loading="lazy"><figcaption>Security groups for the deployment.</figcaption></figure>
-                            <figure class="article-figure"><img src="../public/blog/images/Highly-available-web-app/ha-web-alb-sg.png" alt="Application Load Balancer security group" loading="lazy"><figcaption>ALB security group.</figcaption></figure>
-                            <figure class="article-figure"><img src="../public/blog/images/Highly-available-web-app/ha-web-ec2-sg.png" alt="EC2 security group allowing traffic from the ALB" loading="lazy"><figcaption>EC2 security group.</figcaption></figure>
-                            <figure class="article-figure"><img src="../public/blog/images/Highly-available-web-app/ha-web-ec2-role.png" alt="IAM role for the EC2 instances" loading="lazy"><figcaption>EC2 IAM role for Session Manager.</figcaption></figure>
+                            <figure class="article-figure"><img src="../public/blog/images/Highly-available-web-app/Security-groups.webp" alt="AWS security groups overview" loading="lazy"><figcaption>Security groups for the deployment.</figcaption></figure>
+                            <figure class="article-figure"><img src="../public/blog/images/Highly-available-web-app/ha-web-alb-sg.webp" alt="Application Load Balancer security group" loading="lazy"><figcaption>ALB security group.</figcaption></figure>
+                            <figure class="article-figure"><img src="../public/blog/images/Highly-available-web-app/ha-web-ec2-sg.webp" alt="EC2 security group allowing traffic from the ALB" loading="lazy"><figcaption>EC2 security group.</figcaption></figure>
+                            <figure class="article-figure"><img src="../public/blog/images/Highly-available-web-app/ha-web-ec2-role.webp" alt="IAM role for the EC2 instances" loading="lazy"><figcaption>EC2 IAM role for Session Manager.</figcaption></figure>
                         </div>
                     </section>
 
@@ -135,7 +135,7 @@
                         <p>The template includes everything a new instance needs.</p>
                         <p>That includes the AMI, instance type, security group, IAM role, and a User Data script.</p>
                         <p>The User Data installs Apache automatically and creates a simple webpage that displays information about the running instance. That made it really easy to see which instance was serving each request later on.</p>
-                        <figure class="article-figure"><img src="../public/blog/images/Highly-available-web-app/Launch-Template.png" alt="EC2 Launch Template configuration" loading="lazy"><figcaption>The Launch Template standardizes every instance the group creates.</figcaption></figure>
+                        <figure class="article-figure"><img src="../public/blog/images/Highly-available-web-app/Launch-Template.webp" alt="EC2 Launch Template configuration" loading="lazy"><figcaption>The Launch Template standardizes every instance the group creates.</figcaption></figure>
                     </section>
 
                     <section>
@@ -144,7 +144,7 @@
                         <p>The Target Group keeps track of the EC2 instances and continuously performs health checks.</p>
                         <p>Only healthy instances receive traffic.</p>
                         <p>This was also the point where I finally understood that the Application Load Balancer doesn't send traffic directly to EC2 instances. It sends traffic to the Target Group, and the Target Group decides which healthy instance should receive the request.</p>
-                        <figure class="article-figure"><img src="../public/blog/images/Highly-available-web-app/target-groups.png" alt="Target Group configuration and health check settings" loading="lazy"><figcaption>The Target Group is the health-aware handoff between the ALB and EC2.</figcaption></figure>
+                        <figure class="article-figure"><img src="../public/blog/images/Highly-available-web-app/target-groups.webp" alt="Target Group configuration and health check settings" loading="lazy"><figcaption>The Target Group is the health-aware handoff between the ALB and EC2.</figcaption></figure>
                     </section>
 
                     <section>
@@ -153,8 +153,8 @@
                         <p>I placed it across all three public subnets and connected it to the Target Group.</p>
                         <p>From this point on, users only interact with the load balancer. They never connect directly to the EC2 instances.</p>
                         <div class="figure-grid">
-                            <figure class="article-figure"><img src="../public/blog/images/Highly-available-web-app/ALB.png" alt="Application Load Balancer configuration" loading="lazy"><figcaption>Internet-facing ALB.</figcaption></figure>
-                            <figure class="article-figure"><img src="../public/blog/images/Highly-available-web-app/ALB-Listener.png" alt="Application Load Balancer listener configuration" loading="lazy"><figcaption>HTTP listener forwarding to the Target Group.</figcaption></figure>
+                            <figure class="article-figure"><img src="../public/blog/images/Highly-available-web-app/ALB.webp" alt="Application Load Balancer configuration" loading="lazy"><figcaption>Internet-facing ALB.</figcaption></figure>
+                            <figure class="article-figure"><img src="../public/blog/images/Highly-available-web-app/ALB-Listener.webp" alt="Application Load Balancer listener configuration" loading="lazy"><figcaption>HTTP listener forwarding to the Target Group.</figcaption></figure>
                         </div>
                     </section>
 
@@ -166,8 +166,8 @@
                         <p>Each instance automatically registered with the Target Group, passed the health checks, and started receiving traffic from the Application Load Balancer.</p>
                         <p>Watching everything come together at this point was probably the most satisfying part of the project.</p>
                         <div class="figure-grid">
-                            <figure class="article-figure"><img src="../public/blog/images/Highly-available-web-app/asg-ha-web-asg.png" alt="Auto Scaling Group configuration" loading="lazy"><figcaption>Auto Scaling Group settings.</figcaption></figure>
-                            <figure class="article-figure"><img src="../public/blog/images/Highly-available-web-app/Instances-created-by-asg.png" alt="Three EC2 instances created by the Auto Scaling Group" loading="lazy"><figcaption>Instances created from the template.</figcaption></figure>
+                            <figure class="article-figure"><img src="../public/blog/images/Highly-available-web-app/asg-ha-web-asg.webp" alt="Auto Scaling Group configuration" loading="lazy"><figcaption>Auto Scaling Group settings.</figcaption></figure>
+                            <figure class="article-figure"><img src="../public/blog/images/Highly-available-web-app/Instances-created-by-asg.webp" alt="Three EC2 instances created by the Auto Scaling Group" loading="lazy"><figcaption>Instances created from the template.</figcaption></figure>
                         </div>
                     </section>
 
@@ -178,9 +178,9 @@
                         <p>Since my webpage displays the instance ID and Availability Zone, I could immediately see the requests moving between different EC2 instances.</p>
                         <p>That confirmed the load balancer was distributing traffic correctly across all three Availability Zones.</p>
                         <div class="figure-grid figure-grid--wide">
-                            <figure class="article-figure"><img src="../public/blog/images/Highly-available-web-app/elb-visit-1.png" alt="First response from the load balanced web application" loading="lazy"><figcaption>Request one.</figcaption></figure>
-                            <figure class="article-figure"><img src="../public/blog/images/Highly-available-web-app/ELB-visit-2.png" alt="Second response from a different EC2 instance" loading="lazy"><figcaption>Request two.</figcaption></figure>
-                            <figure class="article-figure"><img src="../public/blog/images/Highly-available-web-app/ELB-Visit-3.png" alt="Third response from another Availability Zone" loading="lazy"><figcaption>Request three, served elsewhere.</figcaption></figure>
+                            <figure class="article-figure"><img src="../public/blog/images/Highly-available-web-app/elb-visit-1.webp" alt="First response from the load balanced web application" loading="lazy"><figcaption>Request one.</figcaption></figure>
+                            <figure class="article-figure"><img src="../public/blog/images/Highly-available-web-app/ELB-visit-2.webp" alt="Second response from a different EC2 instance" loading="lazy"><figcaption>Request two.</figcaption></figure>
+                            <figure class="article-figure"><img src="../public/blog/images/Highly-available-web-app/ELB-Visit-3.webp" alt="Third response from another Availability Zone" loading="lazy"><figcaption>Request three, served elsewhere.</figcaption></figure>
                         </div>
                     </section>
 

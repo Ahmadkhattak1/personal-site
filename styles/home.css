@@ -2215,3 +2215,34 @@
         font-size: 0.62rem;
     }
 }
+
+/* ============================================
+   CREATOR (AYK On Tech)
+   ============================================ */
+.creator { padding-top: var(--space-2xl); }
+.creator-header { max-width: 640px; margin-bottom: 28px; }
+.creator-eyebrow { color: var(--accent); font: 500 .7rem/1.4 var(--font-mono); letter-spacing: .12em; text-transform: uppercase; }
+.creator-title { margin: 12px 0 0; font: 600 clamp(2.1rem, 5vw, 3.7rem)/.95 var(--font-display); letter-spacing: -.06em; }
+.creator-title::before { display: none; }
+.creator-intro { margin-top: 18px; color: var(--text-secondary); line-height: 1.75; }
+.creator-links { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+.creator-link { display: flex; align-items: center; gap: 14px; padding: 22px 18px; color: inherit; text-decoration: none; transition: background-color 150ms ease, color 150ms ease; }
+.creator-link + .creator-link { border-left: 1px solid var(--border); }
+.creator-link svg { width: 22px; height: 22px; flex: 0 0 auto; color: var(--text-secondary); transition: color 150ms ease; }
+.creator-link-text { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.creator-link-name { font: 600 1.05rem/1.1 var(--font-display); letter-spacing: -.03em; }
+.creator-link-handle { color: var(--text-muted); font: 500 .7rem/1.3 var(--font-mono); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.creator-link-arrow { margin-left: auto; color: var(--text-muted); transition: color 150ms ease, transform 150ms ease; }
+.creator-link:hover { background: var(--accent-dim); }
+.creator-link:hover svg, .creator-link:hover .creator-link-arrow { color: var(--accent); }
+.creator-link:hover .creator-link-arrow { transform: translate(2px, -2px); }
+
+@media (max-width: 860px) {
+    .creator-links { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .creator-link:nth-child(3) { border-left: 0; }
+    .creator-link:nth-child(n+3) { border-top: 1px solid var(--border); }
+}
+@media (max-width: 480px) {
+    .creator-links { grid-template-columns: 1fr; }
+    .creator-link + .creator-link { border-left: 0; border-top: 1px solid var(--border); }
+}
