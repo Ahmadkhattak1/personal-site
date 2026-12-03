@@ -1,0 +1,6 @@
+# Hi. I'm studying cyber security, so thank you for looking.
+# Found something? Tell me privately first and I'll fix it fast.
+Contact: mailto:hi@ahmadyaseen.com
+Expires: 2027-12-31T23:59:00.000Z
+Preferred-Languages: en, ur
+Canonical: https://ahmadyaseen.com/.well-known/security.txt

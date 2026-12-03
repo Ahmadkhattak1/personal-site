@@ -1,10 +1,10 @@
 :root {
-    --article-paper: #11151a;
-    --article-ink: #eef2f6;
-    --article-copy: #b7c0ca;
-    --article-muted: #727d89;
-    --article-line: #28313a;
-    --article-orange: #ff9548;
+    --article-paper: var(--paper);
+    --article-ink: var(--ink);
+    --article-copy: var(--ink-2);
+    --article-muted: var(--ink-3);
+    --article-line: var(--line);
+    --article-orange: var(--teal-deep);
 }
 
 .article-page {
@@ -28,8 +28,8 @@
 
 .article-brand {
     color: var(--article-ink);
-    font: 800 1rem/1 var(--font-display);
-    letter-spacing: -.08em;
+    font: 400 1.05rem/1 var(--font-display);
+    letter-spacing: .005em;
     text-decoration: none;
 }
 
@@ -64,8 +64,8 @@
 .article-hero h1 {
     margin: 20px 0 24px;
     color: var(--article-ink);
-    font: 700 clamp(2.3rem, 4.6vw, 4.3rem)/1 var(--font-display);
-    letter-spacing: -.065em;
+    font: 400 clamp(2.3rem, 4.6vw, 4.3rem)/1 var(--font-display);
+    letter-spacing: .005em;
     max-width: 900px;
 }
 
@@ -87,11 +87,11 @@
 }
 
 .article-figure { margin: 36px 0; }
-.article-figure img { display: block; width: 100%; height: auto; border: 1px solid var(--article-line); background: #0b0e11; cursor: zoom-in; }
+.article-figure img { display: block; width: 100%; height: auto; border: 1px solid var(--article-line); background: #ffffff; cursor: zoom-in; }
 .article-figure img:focus-visible { outline: 2px solid var(--article-orange); outline-offset: 4px; }
 .article-figure figcaption { margin-top: 10px; color: var(--article-muted); font: .7rem/1.5 var(--font-mono); }
 .article-figure--hero { margin: 0 auto 92px; max-width: 1120px; }
-.article-figure--hero img { border-color: #39434d; }
+.article-figure--hero img { border-color: var(--line-strong); }
 
 .article-layout { display: grid; grid-template-columns: 180px minmax(0, 700px); gap: 84px; justify-content: center; }
 .article-aside { padding-top: 8px; }
@@ -100,7 +100,7 @@
 
 .article-body { min-width: 0; }
 .article-body section { margin: 0 0 82px; }
-.article-body h2 { display: block; margin: 0 0 24px; padding: 0; border: 0; color: var(--article-ink); font: 700 clamp(1.65rem, 3vw, 2.2rem)/1.1 var(--font-display); letter-spacing: -.04em; }
+.article-body h2 { display: block; margin: 0 0 24px; padding: 0; border: 0; color: var(--article-ink); font: 400 clamp(1.65rem, 3vw, 2.2rem)/1.1 var(--font-display); letter-spacing: .005em; }
 .article-body h2::before { display: none; }
 .article-body p { margin: 0 0 20px; color: var(--article-copy); font-size: 1.06rem; line-height: 1.85; }
 .article-body p:last-child { margin-bottom: 0; }

@@ -1,0 +1,12 @@
+{
+  "name": "ahmadyaseen-chip3d",
+  "private": true,
+  "description": "Builds js/chip3d.js for the home page.",
+  "scripts": {
+    "build": "esbuild chip3d.src.js --bundle --minify --format=esm --target=es2020 --legal-comments=none --outfile=../../js/chip3d.js"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "three": "0.187.0"
+  }
+}

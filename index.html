@@ -1,695 +1,551 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ahmad Yaseen | Cloud Engineer & SaaS Builder</title>
-
-    <!-- SEO Meta Tags -->
-    <meta name="description"
-        content="Cloud engineer and SaaS builder shipping, deploying, and operating live products across application code, cloud infrastructure, and production workflows.">
-    <meta name="keywords"
-        content="Ahmad Yaseen, Cloud Engineer, SaaS Builder, AWS Certified Cloud Practitioner, React, Next.js, Node.js, AWS, Supabase, DigitalOcean, AI, Stumbnail, ClawPilot, LiveBoard, ScreenChat">
+    <title>Ahmad Yaseen</title>
+    <meta name="description" content="Ahmad Yaseen builds software, runs it in the cloud, and explains how technology works as AYK On Tech.">
     <meta name="author" content="Ahmad Yaseen">
-    <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://ahmadyaseen.com">
+    <meta name="theme-color" content="#f5f9f9">
+    <link rel="canonical" href="https://ahmadyaseen.com/">
 
-    <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://ahmadyaseen.com">
-    <meta property="og:title" content="Ahmad Yaseen | Cloud Engineer & SaaS Builder">
-    <meta property="og:description"
-        content="Cloud engineer and SaaS builder shipping, deploying, and operating live products including Stumbnail, ClawPilot, and ScreenChat.">
+    <meta property="og:url" content="https://ahmadyaseen.com/">
+    <meta property="og:title" content="Ahmad Yaseen">
+    <meta property="og:description" content="Software, cloud, AI and security, and the person behind AYK On Tech.">
     <meta property="og:image" content="https://ahmadyaseen.com/public/profile-og.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Ahmad Yaseen">
+    <meta name="twitter:description" content="Software, cloud, AI and security, and the person behind AYK On Tech.">
+    <meta name="twitter:image" content="https://ahmadyaseen.com/public/profile-og.jpg">
 
-    <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://ahmadyaseen.com">
-    <meta property="twitter:title" content="Ahmad Yaseen | Cloud Engineer & SaaS Builder">
-    <meta property="twitter:description"
-        content="Cloud engineer and SaaS builder shipping, deploying, and operating live products including Stumbnail, ClawPilot, and ScreenChat.">
-    <meta property="twitter:image" content="https://ahmadyaseen.com/public/profile-og.jpg">
-    <meta property="twitter:creator" content="@AhmadYKhattak">
-
-    <!-- Structured Data -->
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
         "@type": "Person",
         "name": "Ahmad Yaseen",
+        "alternateName": "AYK",
         "url": "https://ahmadyaseen.com",
         "image": "https://ahmadyaseen.com/public/profile-og.jpg",
-        "jobTitle": "Cloud Engineer & SaaS Builder",
-        "description": "Cloud engineer and SaaS builder shipping, deploying, and operating live products across application code, cloud infrastructure, and production workflows.",
+        "jobTitle": "Software and Cloud Engineer",
+        "alumniOf": "IMSciences, Peshawar",
         "sameAs": [
+            "https://www.youtube.com/@AykOnTech",
+            "https://www.instagram.com/ayk.ontech",
             "https://github.com/ahmadkhattak1",
             "https://www.linkedin.com/in/AhmadYKhattak/",
             "https://x.com/AhmadYKhattak",
-            "https://www.youtube.com/@AykOnTech",
-            "https://www.instagram.com/ayk.ontech",
             "https://www.tiktok.com/@ayk.ontech",
             "https://www.facebook.com/ayk.ontech"
         ]
     }
     </script>
 
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Syne:wght@600;700;800&family=Work+Sans:wght@400;500;600&display=swap"
-        rel="stylesheet">
-
-    <!-- Styles -->
+    <link rel="preload" href="public/fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="public/fonts/ibm-plex-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="icon" href="public/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="styles/main.css">
-    <link rel="stylesheet" href="styles/home.css">
+    <link rel="stylesheet" href="styles/site.css">
+    <script>
+        (function (d) {
+            var h = d.documentElement, flat = false;
+            h.classList.remove('no-js');
+            try {
+                var c = d.createElement('canvas');
+                flat = !(window.WebGLRenderingContext && (c.getContext('webgl2') || c.getContext('webgl')));
+            } catch (e) { flat = true; }
+            if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) flat = true;
+            if (flat) h.classList.add('flat-story');
+        })(document);
+    </script>
 </head>
 
 <body>
-    <!-- Splash Screen Intro -->
-    <div class="splash-screen" id="splashScreen">
-        <div class="splash-container">
-            <div class="splash-greeting" id="splashGreeting">Hello</div>
-            <div class="splash-greeting splash-greeting-next" id="splashGreetingNext"></div>
-        </div>
-    </div>
+    <a class="skip" href="#main">Skip to content</a>
 
-    <!-- Header Navigation -->
-    <header class="header" id="header">
-        <div class="header-inner">
-            <a href="/" class="header-logo">
-                <span class="logo-word"><span class="logo-letter">A</span><span class="logo-rest">hmad</span></span>
-                <span class="logo-word"><span class="logo-letter">Y</span><span class="logo-rest">aseen</span></span>
+    <header class="top">
+        <div class="wrap top-inner">
+            <a class="brand" href="/" aria-label="Ahmad Yaseen, home">
+                <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="4" y="4" width="16" height="16" rx="2" />
+                    <path d="M8 1v3M12 1v3M16 1v3M8 20v3M12 20v3M16 20v3M1 8h3M1 12h3M1 16h3M20 8h3M20 12h3M20 16h3" />
+                    <rect class="brand-core" x="8" y="8" width="8" height="8" rx="1" />
+                </svg>
+                <span>Ahmad Yaseen</span>
             </a>
-
-            <nav class="header-nav" id="headerNav">
-                <a href="/" class="header-link flip-link active cursor-generic-button">
-                    <div class="flip-text">
-                        <span style="--i:0" data-letter="H"></span><span style="--i:1" data-letter="o"></span><span
-                            style="--i:2" data-letter="m"></span><span style="--i:3" data-letter="e"></span>
-                    </div>
-                </a>
-                <a href="#projects" class="header-link flip-link cursor-generic-button">
-                    <div class="flip-text">
-                        <span style="--i:0" data-letter="W"></span><span style="--i:1" data-letter="o"></span><span
-                            style="--i:2" data-letter="r"></span><span style="--i:3" data-letter="k"></span>
-                    </div>
-                </a>
-                <a href="#contact" class="header-link flip-link cursor-generic-button">
-                    <div class="flip-text">
-                        <span style="--i:0" data-letter="C"></span><span style="--i:1" data-letter="o"></span><span
-                            style="--i:2" data-letter="n"></span><span style="--i:3" data-letter="t"></span><span
-                            style="--i:4" data-letter="a"></span><span style="--i:5" data-letter="c"></span><span
-                            style="--i:6" data-letter="t"></span>
-                    </div>
-                </a>
-                <a href="/journal.html" class="header-link flip-link cursor-generic-button">
-                    <div class="flip-text">
-                        <span style="--i:0" data-letter="J"></span><span style="--i:1" data-letter="o"></span><span
-                            style="--i:2" data-letter="u"></span><span style="--i:3" data-letter="r"></span><span
-                            style="--i:4" data-letter="n"></span><span style="--i:5" data-letter="a"></span><span
-                            style="--i:6" data-letter="l"></span>
-                    </div>
-                </a>
+            <nav class="top-nav" aria-label="Main">
+                <a href="#videos">Videos</a>
+                <a href="#work">Work</a>
+                <a href="#contact">Contact</a>
             </nav>
-
-            <div class="header-actions">
-                <a href="#contact" class="header-cta cursor-generic-button">Let's Talk</a>
-            </div>
-
-            <button class="header-toggle cursor-generic-button" id="navToggle" aria-label="Toggle navigation">
-                <span></span>
-                <span></span>
-            </button>
         </div>
     </header>
 
-    <main>
-        <!-- Hero Section -->
-        <section class="hero" id="hero">
-            <div class="hero-contour" aria-hidden="true">
-                <canvas id="heroContourCanvas"></canvas>
-            </div>
-            <div class="container">
-                <div class="hero-content">
-                    <div class="hero-text">
-                        <div class="hero-intro-group">
-                            <h1 class="hero-title animate-fade-up delay-1">Ahmad<br>Yaseen</h1>
-                            <p class="hero-tagline animate-fade-up delay-2">Cloud Engineer for SaaS systems</p>
-                            <p class="hero-summary animate-fade-up delay-3">I ship, deploy, and run products from code to cloud.</p>
+    <main id="main">
+        <!-- Story: patthar se processor tak, in 3D -->
+        <section class="story" data-story data-die-texture="public/3d/die-top.webp" aria-labelledby="hero-name">
+            <div class="story-stage">
+                <div class="wrap story-grid">
+                    <div class="story-copy">
+                        <div class="beat beat--hero is-active" data-beat="0">
+                            <h1 id="hero-name" class="hero-name">Ahmad Yaseen</h1>
+                            <p class="hero-lede">I build software, run it in the cloud, and explain how technology works, right down to the silicon.</p>
+                            <div class="reach">
+                                <p class="reach-intro"><img class="reach-avatar" src="public/avatar.webp" alt="" width="40" height="40"><span>On camera, I'm <strong>AYK On Tech</strong>.</span></p>
+                                <div class="reach-links">
+                                    <a class="reach-link" href="https://www.youtube.com/@AykOnTech" target="_blank" rel="noopener">
+                                        <svg class="reach-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z" /></svg>
+                                        <span class="reach-num" data-stat="yt-subs">2.83K</span>
+                                        <span class="reach-what">subscribers on YouTube</span>
+                                    </a>
+                                    <a class="reach-link" href="https://www.instagram.com/ayk.ontech/" target="_blank" rel="noopener">
+                                        <svg class="reach-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1.1.4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1.1.4-2.2.4-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1.1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1.1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 3.4a6.4 6.4 0 1 0 0 12.8 6.4 6.4 0 0 0 0-12.8zm0 10.6a4.2 4.2 0 1 1 0-8.4 4.2 4.2 0 0 1 0 8.4zm6.7-10.9a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0z" /></svg>
+                                        <span class="reach-num" data-stat="ig-followers">22.1K</span>
+                                        <span class="reach-what">followers on Instagram</span>
+                                    </a>
+                                </div>
+                            </div>
+                            <p class="scroll-hint"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6" /></svg>Scroll to watch a rock become a processor.</p>
                         </div>
-                        <div class="hero-proof-group animate-fade-up delay-4" aria-label="Key highlights">
-                            <div class="hero-proof-line">
-                                <span class="hero-proof-credential">
-                                    <img src="public/certs/aws-certified-cloud-practitioner-sm.png" alt="" class="hero-proof-logo" width="28" height="28">
-                                    AWS Certified: Solutions Architect Associate &amp; Cloud Practitioner
+
+                        <div class="beat" data-beat="1">
+                            <p class="beat-step">1 of 5</p>
+                            <h2 class="beat-title">Patthar</h2>
+                            <p class="beat-text">Every processor starts as a rock. Quartz, mostly: silicon and oxygen.</p>
+                            <button class="beat-watch" type="button" data-play="84rJMTrwZPw"><span class="beat-watch-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" /></svg></span>Watch Part 1</button>
+                        </div>
+
+                        <div class="beat" data-beat="2">
+                            <p class="beat-step">2 of 5</p>
+                            <h2 class="beat-title">Silicon</h2>
+                            <p class="beat-text">Melted down, purified to 99.9999999% silicon, then grown into one giant crystal.</p>
+                            <button class="beat-watch" type="button" data-play="jfomgebzpaw"><span class="beat-watch-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" /></svg></span>Watch Part 7</button>
+                        </div>
+
+                        <div class="beat" data-beat="3">
+                            <p class="beat-step">3 of 5</p>
+                            <h2 class="beat-title">Wafer</h2>
+                            <p class="beat-text">Sliced into wafers less than a millimetre thick, then polished to a mirror.</p>
+                        </div>
+
+                        <div class="beat" data-beat="4">
+                            <p class="beat-step">4 of 5</p>
+                            <h2 class="beat-title">Die</h2>
+                            <p class="beat-text">Printed with light, layer after layer, until every square holds billions of transistors.</p>
+                            <button class="beat-watch" type="button" data-play="SoDmP5R_13I"><span class="beat-watch-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" /></svg></span>Watch Part 3</button>
+                        </div>
+
+                        <div class="beat beat--chip" data-beat="5">
+                            <p class="beat-step">5 of 5</p>
+                            <h2 class="beat-title">Processor</h2>
+                            <div class="beat-body">
+                                <div class="beat-chip-copy">
+                                    <p class="beat-text">Cut out, packaged, ready to think. This one's mine: every block is something I do.</p>
+                                    <div class="legend" role="group" aria-label="Blocks on the chip">
+                                        <button class="legend-item" type="button" data-block="software" aria-pressed="false"><span class="legend-swatch" aria-hidden="true"></span>Software</button>
+                                        <button class="legend-item" type="button" data-block="ai" aria-pressed="false"><span class="legend-swatch" aria-hidden="true"></span>AI</button>
+                                        <button class="legend-item" type="button" data-block="cloud" aria-pressed="false"><span class="legend-swatch" aria-hidden="true"></span>Cloud</button>
+                                        <button class="legend-item" type="button" data-block="security" aria-pressed="false"><span class="legend-swatch" aria-hidden="true"></span>Security</button>
+                                        <button class="legend-item" type="button" data-block="media" aria-pressed="false"><span class="legend-swatch" aria-hidden="true"></span>AYK On Tech</button>
+                                        <button class="legend-item" type="button" data-block="cache" aria-pressed="false"><span class="legend-swatch" aria-hidden="true"></span>Learning</button>
+                                    </div>
+                                    <div class="die-panel" id="die-panel" aria-live="polite">
+                                        <div class="panel" data-panel="intro">
+                                            <p class="panel-body">Point at a block on the chip, or pick one from the list.</p>
+                                        </div>
+                                        <div class="panel" data-panel="software">
+                                            <p class="panel-term">CPU cores</p>
+                                            <p class="panel-title">Software</p>
+                                            <p class="panel-body">I build apps people use every day: a Windows download manager, an iPhone camera app, web apps and browser extensions.</p>
+                                            <p class="panel-built">Built here: <a href="https://github.com/Ahmadkhattak1/awesome-downloader" target="_blank" rel="noopener">Awesome Downloader</a>, <a href="https://github.com/Ahmadkhattak1/teleprompter-ios" target="_blank" rel="noopener">AYK Teleprompter</a>, <a href="https://liveboard-zeta.vercel.app/" target="_blank" rel="noopener">LiveBoard</a>, <a href="https://github.com/Ahmadkhattak1/scrapify-extension" target="_blank" rel="noopener">Scrapify</a></p>
+                                        </div>
+                                        <div class="panel" data-panel="ai">
+                                            <p class="panel-term">Neural engine</p>
+                                            <p class="panel-title">AI</p>
+                                            <p class="panel-body">I ship AI products and write code alongside AI every day, from a browser agent to hosting for AI agents.</p>
+                                            <p class="panel-built">Built here: <a href="https://screenchat.ahmadyaseen.com" target="_blank" rel="noopener">ScreenChat</a>, plus ClawPilot and Stumbnail before I retired them</p>
+                                        </div>
+                                        <div class="panel" data-panel="cache">
+                                            <p class="panel-term">Cache</p>
+                                            <p class="panel-title">Learning</p>
+                                            <p class="panel-body">BS in Computer Science from IMSciences, Peshawar. I've published a review of machine-learning models that predict software defects.</p>
+                                            <p class="panel-built"><a href="https://amresearchjournal.com/index.php/Journal/article/view/1416" target="_blank" rel="noopener">Read the paper</a></p>
+                                        </div>
+                                        <div class="panel" data-panel="security">
+                                            <p class="panel-term">Secure enclave</p>
+                                            <p class="panel-title">Security</p>
+                                            <p class="panel-body">Next: an MSc in Cyber Security at Edinburgh Napier University in Scotland. Until then, least-privilege access and clean secrets in everything I ship.</p>
+                                        </div>
+                                        <div class="panel" data-panel="media">
+                                            <p class="panel-term">Media engine</p>
+                                            <p class="panel-title">AYK On Tech</p>
+                                            <p class="panel-body">I explain how technology works, in Urdu, to <span data-stat="ig-followers">22.1K</span> followers on Instagram and <span data-stat="yt-subs">2.83K</span> subscribers on YouTube.</p>
+                                            <p class="panel-built"><a href="#videos">Watch Patthar se Processor Tak</a></p>
+                                        </div>
+                                        <div class="panel" data-panel="cloud">
+                                            <p class="panel-term">I/O and fabric</p>
+                                            <p class="panel-title">Cloud</p>
+                                            <p class="panel-body">AWS Certified Solutions Architect (Associate) and Cloud Practitioner. I deploy products, keep them running and keep the bill sane.</p>
+                                            <p class="panel-built">Built here: ClawPilot's managed machines, and the hosting behind everything on this page</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <figure class="flat-die" id="flat-die">
+                                    <svg class="die" viewBox="0 0 480 480" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><g class="d-chip"><rect class="d-edge" x="20" y="20" width="440" height="440" rx="6"/><rect class="d-seal" x="27" y="27" width="426" height="426" rx="3"/><g class="d-stubs"><line class="d-stub" data-b="software" style="--i:1" x1="74" y1="42" x2="74" y2="64"/><line class="d-stub" data-b="software" style="--i:2" x1="96" y1="42" x2="96" y2="64"/><line class="d-stub" data-b="software" style="--i:3" x1="118" y1="42" x2="118" y2="64"/><line class="d-stub" data-b="software" style="--i:4" x1="140" y1="42" x2="140" y2="64"/><line class="d-stub" data-b="software" style="--i:5" x1="162" y1="42" x2="162" y2="64"/><line class="d-stub" data-b="software" style="--i:6" x1="184" y1="42" x2="184" y2="64"/><line class="d-stub" data-b="software" style="--i:7" x1="206" y1="42" x2="206" y2="64"/><line class="d-stub" data-b="software" style="--i:8" x1="228" y1="42" x2="228" y2="64"/><line class="d-stub" data-b="software" style="--i:9" x1="250" y1="42" x2="250" y2="64"/><line class="d-stub" data-b="ai" style="--i:11" x1="294" y1="42" x2="294" y2="64"/><line class="d-stub" data-b="ai" style="--i:12" x1="316" y1="42" x2="316" y2="64"/><line class="d-stub" data-b="ai" style="--i:13" x1="338" y1="42" x2="338" y2="64"/><line class="d-stub" data-b="ai" style="--i:14" x1="360" y1="42" x2="360" y2="64"/><line class="d-stub" data-b="ai" style="--i:15" x1="382" y1="42" x2="382" y2="64"/><line class="d-stub" data-b="ai" style="--i:16" x1="404" y1="42" x2="404" y2="64"/><line class="d-stub" data-b="ai" style="--i:1" x1="438" y1="74" x2="416" y2="74"/><line class="d-stub" data-b="ai" style="--i:2" x1="438" y1="96" x2="416" y2="96"/><line class="d-stub" data-b="ai" style="--i:3" x1="438" y1="118" x2="416" y2="118"/><line class="d-stub" data-b="ai" style="--i:4" x1="438" y1="140" x2="416" y2="140"/><line class="d-stub" data-b="ai" style="--i:5" x1="438" y1="162" x2="416" y2="162"/><line class="d-stub" data-b="ai" style="--i:6" x1="438" y1="184" x2="416" y2="184"/><line class="d-stub" data-b="security" style="--i:8" x1="438" y1="228" x2="416" y2="228"/><line class="d-stub" data-b="security" style="--i:9" x1="438" y1="250" x2="416" y2="250"/><line class="d-stub" data-b="security" style="--i:10" x1="438" y1="272" x2="416" y2="272"/><line class="d-stub" data-b="security" style="--i:11" x1="438" y1="294" x2="416" y2="294"/><line class="d-stub" data-b="cloud" style="--i:13" x1="438" y1="338" x2="416" y2="338"/><line class="d-stub" data-b="cloud" style="--i:14" x1="438" y1="360" x2="416" y2="360"/><line class="d-stub" data-b="cloud" style="--i:15" x1="438" y1="382" x2="416" y2="382"/><line class="d-stub" data-b="cloud" style="--i:16" x1="438" y1="404" x2="416" y2="404"/><line class="d-stub" data-b="media" style="--i:1" x1="74" y1="438" x2="74" y2="416"/><line class="d-stub" data-b="media" style="--i:2" x1="96" y1="438" x2="96" y2="416"/><line class="d-stub" data-b="media" style="--i:3" x1="118" y1="438" x2="118" y2="416"/><line class="d-stub" data-b="media" style="--i:4" x1="140" y1="438" x2="140" y2="416"/><line class="d-stub" data-b="media" style="--i:5" x1="162" y1="438" x2="162" y2="416"/><line class="d-stub" data-b="media" style="--i:6" x1="184" y1="438" x2="184" y2="416"/><line class="d-stub" data-b="media" style="--i:7" x1="206" y1="438" x2="206" y2="416"/><line class="d-stub" data-b="cloud" style="--i:8" x1="228" y1="438" x2="228" y2="416"/><line class="d-stub" data-b="cloud" style="--i:9" x1="250" y1="438" x2="250" y2="416"/><line class="d-stub" data-b="cloud" style="--i:10" x1="272" y1="438" x2="272" y2="416"/><line class="d-stub" data-b="cloud" style="--i:11" x1="294" y1="438" x2="294" y2="416"/><line class="d-stub" data-b="cloud" style="--i:12" x1="316" y1="438" x2="316" y2="416"/><line class="d-stub" data-b="cloud" style="--i:13" x1="338" y1="438" x2="338" y2="416"/><line class="d-stub" data-b="cloud" style="--i:14" x1="360" y1="438" x2="360" y2="416"/><line class="d-stub" data-b="cloud" style="--i:15" x1="382" y1="438" x2="382" y2="416"/><line class="d-stub" data-b="cloud" style="--i:16" x1="404" y1="438" x2="404" y2="416"/><line class="d-stub" data-b="software" style="--i:1" x1="42" y1="74" x2="64" y2="74"/><line class="d-stub" data-b="software" style="--i:2" x1="42" y1="96" x2="64" y2="96"/><line class="d-stub" data-b="software" style="--i:3" x1="42" y1="118" x2="64" y2="118"/><line class="d-stub" data-b="software" style="--i:4" x1="42" y1="140" x2="64" y2="140"/><line class="d-stub" data-b="software" style="--i:5" x1="42" y1="162" x2="64" y2="162"/><line class="d-stub" data-b="software" style="--i:6" x1="42" y1="184" x2="64" y2="184"/><line class="d-stub" data-b="cache" style="--i:8" x1="42" y1="228" x2="64" y2="228"/><line class="d-stub" data-b="cache" style="--i:9" x1="42" y1="250" x2="64" y2="250"/><line class="d-stub" data-b="cache" style="--i:10" x1="42" y1="272" x2="64" y2="272"/><line class="d-stub" data-b="cache" style="--i:11" x1="42" y1="294" x2="64" y2="294"/><line class="d-stub" data-b="media" style="--i:13" x1="42" y1="338" x2="64" y2="338"/><line class="d-stub" data-b="media" style="--i:14" x1="42" y1="360" x2="64" y2="360"/><line class="d-stub" data-b="media" style="--i:15" x1="42" y1="382" x2="64" y2="382"/><line class="d-stub" data-b="media" style="--i:16" x1="42" y1="404" x2="64" y2="404"/></g><g class="d-links"><path class="d-link" data-b="software ai" d="M264 96 H276"/><path class="d-link" data-b="software ai" d="M264 132 H270 V168 H276"/><path class="d-link" data-b="software cache" d="M120 204 V216"/><path class="d-link" data-b="software cache" d="M200 204 V210 H232 V216"/><path class="d-link" data-b="ai security" d="M346 204 V210 H362 V216"/><path class="d-link" data-b="cache security" d="M296 248 H308"/><path class="d-link" data-b="cache security" d="M296 284 H302 V292 H308"/><path class="d-link" data-b="cache media" d="M110 312 V324"/><path class="d-link" data-b="cache cloud" d="M250 312 V318 H262 V324"/><path class="d-link" data-b="security cloud" d="M362 312 V324"/><path class="d-link" data-b="media cloud" d="M214 372 H226"/><path class="d-link" data-b="media cloud" d="M214 400 H220 V392 H226"/></g><g class="d-pads"><rect class="d-pad" x="47.5" y="33" width="9" height="9" rx="1"/><rect class="d-pad" x="69.5" y="33" width="9" height="9" rx="1" data-b="software"/><rect class="d-pad" x="91.5" y="33" width="9" height="9" rx="1" data-b="software"/><rect class="d-pad" x="113.5" y="33" width="9" height="9" rx="1" data-b="software"/><rect class="d-pad" x="135.5" y="33" width="9" height="9" rx="1" data-b="software"/><rect class="d-pad" x="157.5" y="33" width="9" height="9" rx="1" data-b="software"/><rect class="d-pad" x="179.5" y="33" width="9" height="9" rx="1" data-b="software"/><rect class="d-pad" x="201.5" y="33" width="9" height="9" rx="1" data-b="software"/><rect class="d-pad" x="223.5" y="33" width="9" height="9" rx="1" data-b="software"/><rect class="d-pad" x="245.5" y="33" width="9" height="9" rx="1" data-b="software"/><rect class="d-pad" x="267.5" y="33" width="9" height="9" rx="1"/><rect class="d-pad" x="289.5" y="33" width="9" height="9" rx="1" data-b="ai"/><rect class="d-pad" x="311.5" y="33" width="9" height="9" rx="1" data-b="ai"/><rect class="d-pad" x="333.5" y="33" width="9" height="9" rx="1" data-b="ai"/><rect class="d-pad" x="355.5" y="33" width="9" height="9" rx="1" data-b="ai"/><rect class="d-pad" x="377.5" y="33" width="9" height="9" rx="1" data-b="ai"/><rect class="d-pad" x="399.5" y="33" width="9" height="9" rx="1" data-b="ai"/><rect class="d-pad" x="421.5" y="33" width="9" height="9" rx="1"/><rect class="d-pad" x="438" y="47.5" width="9" height="9" rx="1"/><rect class="d-pad" x="438" y="69.5" width="9" height="9" rx="1" data-b="ai"/><rect class="d-pad" x="438" y="91.5" width="9" height="9" rx="1" data-b="ai"/><rect class="d-pad" x="438" y="113.5" width="9" height="9" rx="1" data-b="ai"/><rect class="d-pad" x="438" y="135.5" width="9" height="9" rx="1" data-b="ai"/><rect class="d-pad" x="438" y="157.5" width="9" height="9" rx="1" data-b="ai"/><rect class="d-pad" x="438" y="179.5" width="9" height="9" rx="1" data-b="ai"/><rect class="d-pad" x="438" y="201.5" width="9" height="9" rx="1"/><rect class="d-pad" x="438" y="223.5" width="9" height="9" rx="1" data-b="security"/><rect class="d-pad" x="438" y="245.5" width="9" height="9" rx="1" data-b="security"/><rect class="d-pad" x="438" y="267.5" width="9" height="9" rx="1" data-b="security"/><rect class="d-pad" x="438" y="289.5" width="9" height="9" rx="1" data-b="security"/><rect class="d-pad" x="438" y="311.5" width="9" height="9" rx="1"/><rect class="d-pad" x="438" y="333.5" width="9" height="9" rx="1" data-b="cloud"/><rect class="d-pad" x="438" y="355.5" width="9" height="9" rx="1" data-b="cloud"/><rect class="d-pad" x="438" y="377.5" width="9" height="9" rx="1" data-b="cloud"/><rect class="d-pad" x="438" y="399.5" width="9" height="9" rx="1" data-b="cloud"/><rect class="d-pad" x="438" y="421.5" width="9" height="9" rx="1"/><rect class="d-pad" x="47.5" y="438" width="9" height="9" rx="1"/><rect class="d-pad" x="69.5" y="438" width="9" height="9" rx="1" data-b="media"/><rect class="d-pad" x="91.5" y="438" width="9" height="9" rx="1" data-b="media"/><rect class="d-pad" x="113.5" y="438" width="9" height="9" rx="1" data-b="media"/><rect class="d-pad" x="135.5" y="438" width="9" height="9" rx="1" data-b="media"/><rect class="d-pad" x="157.5" y="438" width="9" height="9" rx="1" data-b="media"/><rect class="d-pad" x="179.5" y="438" width="9" height="9" rx="1" data-b="media"/><rect class="d-pad" x="201.5" y="438" width="9" height="9" rx="1" data-b="media"/><rect class="d-pad" x="223.5" y="438" width="9" height="9" rx="1" data-b="cloud"/><rect class="d-pad" x="245.5" y="438" width="9" height="9" rx="1" data-b="cloud"/><rect class="d-pad" x="267.5" y="438" width="9" height="9" rx="1" data-b="cloud"/><rect class="d-pad" x="289.5" y="438" width="9" height="9" rx="1" data-b="cloud"/><rect class="d-pad" x="311.5" y="438" width="9" height="9" rx="1" data-b="cloud"/><rect class="d-pad" x="333.5" y="438" width="9" height="9" rx="1" data-b="cloud"/><rect class="d-pad" x="355.5" y="438" width="9" height="9" rx="1" data-b="cloud"/><rect class="d-pad" x="377.5" y="438" width="9" height="9" rx="1" data-b="cloud"/><rect class="d-pad" x="399.5" y="438" width="9" height="9" rx="1" data-b="cloud"/><rect class="d-pad" x="421.5" y="438" width="9" height="9" rx="1"/><rect class="d-pad" x="33" y="47.5" width="9" height="9" rx="1"/><rect class="d-pad" x="33" y="69.5" width="9" height="9" rx="1" data-b="software"/><rect class="d-pad" x="33" y="91.5" width="9" height="9" rx="1" data-b="software"/><rect class="d-pad" x="33" y="113.5" width="9" height="9" rx="1" data-b="software"/><rect class="d-pad" x="33" y="135.5" width="9" height="9" rx="1" data-b="software"/><rect class="d-pad" x="33" y="157.5" width="9" height="9" rx="1" data-b="software"/><rect class="d-pad" x="33" y="179.5" width="9" height="9" rx="1" data-b="software"/><rect class="d-pad" x="33" y="201.5" width="9" height="9" rx="1"/><rect class="d-pad" x="33" y="223.5" width="9" height="9" rx="1" data-b="cache"/><rect class="d-pad" x="33" y="245.5" width="9" height="9" rx="1" data-b="cache"/><rect class="d-pad" x="33" y="267.5" width="9" height="9" rx="1" data-b="cache"/><rect class="d-pad" x="33" y="289.5" width="9" height="9" rx="1" data-b="cache"/><rect class="d-pad" x="33" y="311.5" width="9" height="9" rx="1"/><rect class="d-pad" x="33" y="333.5" width="9" height="9" rx="1" data-b="media"/><rect class="d-pad" x="33" y="355.5" width="9" height="9" rx="1" data-b="media"/><rect class="d-pad" x="33" y="377.5" width="9" height="9" rx="1" data-b="media"/><rect class="d-pad" x="33" y="399.5" width="9" height="9" rx="1" data-b="media"/><rect class="d-pad" x="33" y="421.5" width="9" height="9" rx="1"/></g><g class="d-block" data-b="software" style="--n:0"><rect class="d-block-bg" x="64" y="64" width="200" height="140" rx="3"/><rect class="d-core" x="72" y="108" width="88" height="40" rx="2"/><line class="d-cell-line" x1="134" y1="112" x2="156" y2="112"/><line class="d-cell-line" x1="134" y1="115" x2="156" y2="115"/><line class="d-cell-line" x1="134" y1="118" x2="156" y2="118"/><line class="d-cell-line" x1="134" y1="121" x2="156" y2="121"/><line class="d-cell-line" x1="134" y1="124" x2="156" y2="124"/><line class="d-cell-line" x1="134" y1="127" x2="156" y2="127"/><line class="d-cell-line" x1="134" y1="130" x2="156" y2="130"/><line class="d-cell-line" x1="134" y1="133" x2="156" y2="133"/><line class="d-cell-line" x1="134" y1="136" x2="156" y2="136"/><line class="d-cell-line" x1="134" y1="139" x2="156" y2="139"/><rect class="d-cell" x="77" y="114" width="10" height="10" rx="1"/><rect class="d-cell" x="90" y="114" width="10" height="10" rx="1"/><rect class="d-cell" x="103" y="114" width="10" height="10" rx="1"/><rect class="d-cell d-cell--soft" x="77" y="128" width="36" height="14" rx="1"/><rect class="d-core" x="168" y="108" width="88" height="40" rx="2"/><line class="d-cell-line" x1="230" y1="112" x2="252" y2="112"/><line class="d-cell-line" x1="230" y1="115" x2="252" y2="115"/><line class="d-cell-line" x1="230" y1="118" x2="252" y2="118"/><line class="d-cell-line" x1="230" y1="121" x2="252" y2="121"/><line class="d-cell-line" x1="230" y1="124" x2="252" y2="124"/><line class="d-cell-line" x1="230" y1="127" x2="252" y2="127"/><line class="d-cell-line" x1="230" y1="130" x2="252" y2="130"/><line class="d-cell-line" x1="230" y1="133" x2="252" y2="133"/><line class="d-cell-line" x1="230" y1="136" x2="252" y2="136"/><line class="d-cell-line" x1="230" y1="139" x2="252" y2="139"/><rect class="d-cell" x="173" y="114" width="10" height="10" rx="1"/><rect class="d-cell" x="186" y="114" width="10" height="10" rx="1"/><rect class="d-cell" x="199" y="114" width="10" height="10" rx="1"/><rect class="d-cell d-cell--soft" x="173" y="128" width="36" height="14" rx="1"/><rect class="d-core" x="72" y="156" width="88" height="40" rx="2"/><line class="d-cell-line" x1="134" y1="160" x2="156" y2="160"/><line class="d-cell-line" x1="134" y1="163" x2="156" y2="163"/><line class="d-cell-line" x1="134" y1="166" x2="156" y2="166"/><line class="d-cell-line" x1="134" y1="169" x2="156" y2="169"/><line class="d-cell-line" x1="134" y1="172" x2="156" y2="172"/><line class="d-cell-line" x1="134" y1="175" x2="156" y2="175"/><line class="d-cell-line" x1="134" y1="178" x2="156" y2="178"/><line class="d-cell-line" x1="134" y1="181" x2="156" y2="181"/><line class="d-cell-line" x1="134" y1="184" x2="156" y2="184"/><line class="d-cell-line" x1="134" y1="187" x2="156" y2="187"/><rect class="d-cell" x="77" y="162" width="10" height="10" rx="1"/><rect class="d-cell" x="90" y="162" width="10" height="10" rx="1"/><rect class="d-cell" x="103" y="162" width="10" height="10" rx="1"/><rect class="d-cell d-cell--soft" x="77" y="176" width="36" height="14" rx="1"/><rect class="d-core" x="168" y="156" width="88" height="40" rx="2"/><line class="d-cell-line" x1="230" y1="160" x2="252" y2="160"/><line class="d-cell-line" x1="230" y1="163" x2="252" y2="163"/><line class="d-cell-line" x1="230" y1="166" x2="252" y2="166"/><line class="d-cell-line" x1="230" y1="169" x2="252" y2="169"/><line class="d-cell-line" x1="230" y1="172" x2="252" y2="172"/><line class="d-cell-line" x1="230" y1="175" x2="252" y2="175"/><line class="d-cell-line" x1="230" y1="178" x2="252" y2="178"/><line class="d-cell-line" x1="230" y1="181" x2="252" y2="181"/><line class="d-cell-line" x1="230" y1="184" x2="252" y2="184"/><line class="d-cell-line" x1="230" y1="187" x2="252" y2="187"/><rect class="d-cell" x="173" y="162" width="10" height="10" rx="1"/><rect class="d-cell" x="186" y="162" width="10" height="10" rx="1"/><rect class="d-cell" x="199" y="162" width="10" height="10" rx="1"/><rect class="d-cell d-cell--soft" x="173" y="176" width="36" height="14" rx="1"/><text class="d-role" x="74" y="86">Software</text><text class="d-term" x="74" y="99">CPU cores</text></g><g class="d-block" data-b="ai" style="--n:1"><rect class="d-block-bg" x="276" y="64" width="140" height="140" rx="3"/><rect class="d-cell" x="289.5" y="108.5" width="9" height="9" rx="1"/><rect class="d-cell" x="302.5" y="108.5" width="9" height="9" rx="1"/><rect class="d-cell" x="315.5" y="108.5" width="9" height="9" rx="1"/><rect class="d-cell" x="328.5" y="108.5" width="9" height="9" rx="1"/><rect class="d-cell" x="341.5" y="108.5" width="9" height="9" rx="1"/><rect class="d-cell" x="354.5" y="108.5" width="9" height="9" rx="1"/><rect class="d-cell" x="367.5" y="108.5" width="9" height="9" rx="1"/><rect class="d-cell" x="380.5" y="108.5" width="9" height="9" rx="1"/><rect class="d-cell" x="393.5" y="108.5" width="9" height="9" rx="1"/><rect class="d-cell" x="289.5" y="121.5" width="9" height="9" rx="1"/><rect class="d-cell" x="302.5" y="121.5" width="9" height="9" rx="1"/><rect class="d-cell" x="315.5" y="121.5" width="9" height="9" rx="1"/><rect class="d-cell" x="328.5" y="121.5" width="9" height="9" rx="1"/><rect class="d-cell" x="341.5" y="121.5" width="9" height="9" rx="1"/><rect class="d-cell" x="354.5" y="121.5" width="9" height="9" rx="1"/><rect class="d-cell" x="367.5" y="121.5" width="9" height="9" rx="1"/><rect class="d-cell" x="380.5" y="121.5" width="9" height="9" rx="1"/><rect class="d-cell" x="393.5" y="121.5" width="9" height="9" rx="1"/><rect class="d-cell" x="289.5" y="134.5" width="9" height="9" rx="1"/><rect class="d-cell" x="302.5" y="134.5" width="9" height="9" rx="1"/><rect class="d-cell" x="315.5" y="134.5" width="9" height="9" rx="1"/><rect class="d-cell" x="328.5" y="134.5" width="9" height="9" rx="1"/><rect class="d-cell" x="341.5" y="134.5" width="9" height="9" rx="1"/><rect class="d-cell" x="354.5" y="134.5" width="9" height="9" rx="1"/><rect class="d-cell" x="367.5" y="134.5" width="9" height="9" rx="1"/><rect class="d-cell" x="380.5" y="134.5" width="9" height="9" rx="1"/><rect class="d-cell" x="393.5" y="134.5" width="9" height="9" rx="1"/><rect class="d-cell" x="289.5" y="147.5" width="9" height="9" rx="1"/><rect class="d-cell" x="302.5" y="147.5" width="9" height="9" rx="1"/><rect class="d-cell" x="315.5" y="147.5" width="9" height="9" rx="1"/><rect class="d-cell" x="328.5" y="147.5" width="9" height="9" rx="1"/><rect class="d-cell" x="341.5" y="147.5" width="9" height="9" rx="1"/><rect class="d-cell" x="354.5" y="147.5" width="9" height="9" rx="1"/><rect class="d-cell" x="367.5" y="147.5" width="9" height="9" rx="1"/><rect class="d-cell" x="380.5" y="147.5" width="9" height="9" rx="1"/><rect class="d-cell" x="393.5" y="147.5" width="9" height="9" rx="1"/><rect class="d-cell" x="289.5" y="160.5" width="9" height="9" rx="1"/><rect class="d-cell" x="302.5" y="160.5" width="9" height="9" rx="1"/><rect class="d-cell" x="315.5" y="160.5" width="9" height="9" rx="1"/><rect class="d-cell" x="328.5" y="160.5" width="9" height="9" rx="1"/><rect class="d-cell" x="341.5" y="160.5" width="9" height="9" rx="1"/><rect class="d-cell" x="354.5" y="160.5" width="9" height="9" rx="1"/><rect class="d-cell" x="367.5" y="160.5" width="9" height="9" rx="1"/><rect class="d-cell" x="380.5" y="160.5" width="9" height="9" rx="1"/><rect class="d-cell" x="393.5" y="160.5" width="9" height="9" rx="1"/><rect class="d-cell" x="289.5" y="173.5" width="9" height="9" rx="1"/><rect class="d-cell" x="302.5" y="173.5" width="9" height="9" rx="1"/><rect class="d-cell" x="315.5" y="173.5" width="9" height="9" rx="1"/><rect class="d-cell" x="328.5" y="173.5" width="9" height="9" rx="1"/><rect class="d-cell" x="341.5" y="173.5" width="9" height="9" rx="1"/><rect class="d-cell" x="354.5" y="173.5" width="9" height="9" rx="1"/><rect class="d-cell" x="367.5" y="173.5" width="9" height="9" rx="1"/><rect class="d-cell" x="380.5" y="173.5" width="9" height="9" rx="1"/><rect class="d-cell" x="393.5" y="173.5" width="9" height="9" rx="1"/><rect class="d-cell" x="289.5" y="186.5" width="9" height="9" rx="1"/><rect class="d-cell" x="302.5" y="186.5" width="9" height="9" rx="1"/><rect class="d-cell" x="315.5" y="186.5" width="9" height="9" rx="1"/><rect class="d-cell" x="328.5" y="186.5" width="9" height="9" rx="1"/><rect class="d-cell" x="341.5" y="186.5" width="9" height="9" rx="1"/><rect class="d-cell" x="354.5" y="186.5" width="9" height="9" rx="1"/><rect class="d-cell" x="367.5" y="186.5" width="9" height="9" rx="1"/><rect class="d-cell" x="380.5" y="186.5" width="9" height="9" rx="1"/><rect class="d-cell" x="393.5" y="186.5" width="9" height="9" rx="1"/><text class="d-role" x="286" y="86">AI</text><text class="d-term" x="286" y="99">Neural engine</text></g><g class="d-block" data-b="cache" style="--n:2"><rect class="d-block-bg" x="64" y="216" width="232" height="96" rx="3"/><rect class="d-core" x="72" y="260" width="51" height="44" rx="1"/><line class="d-cell-line" x1="75" y1="263" x2="120" y2="263"/><line class="d-cell-line" x1="75" y1="266" x2="120" y2="266"/><line class="d-cell-line" x1="75" y1="269" x2="120" y2="269"/><line class="d-cell-line" x1="75" y1="272" x2="120" y2="272"/><line class="d-cell-line" x1="75" y1="275" x2="120" y2="275"/><line class="d-cell-line" x1="75" y1="278" x2="120" y2="278"/><line class="d-cell-line" x1="75" y1="281" x2="120" y2="281"/><line class="d-cell-line" x1="75" y1="284" x2="120" y2="284"/><line class="d-cell-line" x1="75" y1="287" x2="120" y2="287"/><line class="d-cell-line" x1="75" y1="290" x2="120" y2="290"/><line class="d-cell-line" x1="75" y1="293" x2="120" y2="293"/><line class="d-cell-line" x1="75" y1="296" x2="120" y2="296"/><line class="d-cell-line" x1="75" y1="299" x2="120" y2="299"/><line class="d-spine" x1="97.5" y1="260" x2="97.5" y2="304"/><rect class="d-core" x="127" y="260" width="51" height="44" rx="1"/><line class="d-cell-line" x1="130" y1="263" x2="175" y2="263"/><line class="d-cell-line" x1="130" y1="266" x2="175" y2="266"/><line class="d-cell-line" x1="130" y1="269" x2="175" y2="269"/><line class="d-cell-line" x1="130" y1="272" x2="175" y2="272"/><line class="d-cell-line" x1="130" y1="275" x2="175" y2="275"/><line class="d-cell-line" x1="130" y1="278" x2="175" y2="278"/><line class="d-cell-line" x1="130" y1="281" x2="175" y2="281"/><line class="d-cell-line" x1="130" y1="284" x2="175" y2="284"/><line class="d-cell-line" x1="130" y1="287" x2="175" y2="287"/><line class="d-cell-line" x1="130" y1="290" x2="175" y2="290"/><line class="d-cell-line" x1="130" y1="293" x2="175" y2="293"/><line class="d-cell-line" x1="130" y1="296" x2="175" y2="296"/><line class="d-cell-line" x1="130" y1="299" x2="175" y2="299"/><line class="d-spine" x1="152.5" y1="260" x2="152.5" y2="304"/><rect class="d-core" x="182" y="260" width="51" height="44" rx="1"/><line class="d-cell-line" x1="185" y1="263" x2="230" y2="263"/><line class="d-cell-line" x1="185" y1="266" x2="230" y2="266"/><line class="d-cell-line" x1="185" y1="269" x2="230" y2="269"/><line class="d-cell-line" x1="185" y1="272" x2="230" y2="272"/><line class="d-cell-line" x1="185" y1="275" x2="230" y2="275"/><line class="d-cell-line" x1="185" y1="278" x2="230" y2="278"/><line class="d-cell-line" x1="185" y1="281" x2="230" y2="281"/><line class="d-cell-line" x1="185" y1="284" x2="230" y2="284"/><line class="d-cell-line" x1="185" y1="287" x2="230" y2="287"/><line class="d-cell-line" x1="185" y1="290" x2="230" y2="290"/><line class="d-cell-line" x1="185" y1="293" x2="230" y2="293"/><line class="d-cell-line" x1="185" y1="296" x2="230" y2="296"/><line class="d-cell-line" x1="185" y1="299" x2="230" y2="299"/><line class="d-spine" x1="207.5" y1="260" x2="207.5" y2="304"/><rect class="d-core" x="237" y="260" width="51" height="44" rx="1"/><line class="d-cell-line" x1="240" y1="263" x2="285" y2="263"/><line class="d-cell-line" x1="240" y1="266" x2="285" y2="266"/><line class="d-cell-line" x1="240" y1="269" x2="285" y2="269"/><line class="d-cell-line" x1="240" y1="272" x2="285" y2="272"/><line class="d-cell-line" x1="240" y1="275" x2="285" y2="275"/><line class="d-cell-line" x1="240" y1="278" x2="285" y2="278"/><line class="d-cell-line" x1="240" y1="281" x2="285" y2="281"/><line class="d-cell-line" x1="240" y1="284" x2="285" y2="284"/><line class="d-cell-line" x1="240" y1="287" x2="285" y2="287"/><line class="d-cell-line" x1="240" y1="290" x2="285" y2="290"/><line class="d-cell-line" x1="240" y1="293" x2="285" y2="293"/><line class="d-cell-line" x1="240" y1="296" x2="285" y2="296"/><line class="d-cell-line" x1="240" y1="299" x2="285" y2="299"/><line class="d-spine" x1="262.5" y1="260" x2="262.5" y2="304"/><text class="d-role" x="74" y="238">Learning</text><text class="d-term" x="74" y="251">Cache</text></g><g class="d-block" data-b="security" style="--n:3"><rect class="d-block-bg" x="308" y="216" width="108" height="96" rx="3"/><rect class="d-core" x="322" y="261.2" width="80" height="41.6" rx="2"/><rect class="d-core" x="334" y="267.44" width="56" height="29.12" rx="2"/><rect class="d-core" x="346" y="273.68" width="32" height="16.64" rx="2"/><path class="d-glyph" d="M358 281 v-3 a4 4 0 0 1 8 0 v3"/><rect class="d-glyph-fill" x="356" y="281" width="12" height="9" rx="1.5"/><text class="d-role" x="318" y="238">Security</text><text class="d-term" x="318" y="251">Secure enclave</text></g><g class="d-block" data-b="media" style="--n:4"><rect class="d-block-bg" x="64" y="324" width="150" height="92" rx="3"/><rect class="d-core" x="72" y="368" width="134" height="40" rx="2"/><rect class="d-cell" x="77" y="371" width="4" height="3" rx="0.5"/><rect class="d-cell" x="77" y="402" width="4" height="3" rx="0.5"/><rect class="d-cell" x="86" y="371" width="4" height="3" rx="0.5"/><rect class="d-cell" x="86" y="402" width="4" height="3" rx="0.5"/><rect class="d-cell" x="95" y="371" width="4" height="3" rx="0.5"/><rect class="d-cell" x="95" y="402" width="4" height="3" rx="0.5"/><rect class="d-cell" x="104" y="371" width="4" height="3" rx="0.5"/><rect class="d-cell" x="104" y="402" width="4" height="3" rx="0.5"/><rect class="d-cell" x="113" y="371" width="4" height="3" rx="0.5"/><rect class="d-cell" x="113" y="402" width="4" height="3" rx="0.5"/><rect class="d-cell" x="122" y="371" width="4" height="3" rx="0.5"/><rect class="d-cell" x="122" y="402" width="4" height="3" rx="0.5"/><rect class="d-cell" x="131" y="371" width="4" height="3" rx="0.5"/><rect class="d-cell" x="131" y="402" width="4" height="3" rx="0.5"/><rect class="d-cell" x="140" y="371" width="4" height="3" rx="0.5"/><rect class="d-cell" x="140" y="402" width="4" height="3" rx="0.5"/><rect class="d-cell" x="149" y="371" width="4" height="3" rx="0.5"/><rect class="d-cell" x="149" y="402" width="4" height="3" rx="0.5"/><rect class="d-cell" x="158" y="371" width="4" height="3" rx="0.5"/><rect class="d-cell" x="158" y="402" width="4" height="3" rx="0.5"/><rect class="d-cell" x="167" y="371" width="4" height="3" rx="0.5"/><rect class="d-cell" x="167" y="402" width="4" height="3" rx="0.5"/><rect class="d-cell" x="176" y="371" width="4" height="3" rx="0.5"/><rect class="d-cell" x="176" y="402" width="4" height="3" rx="0.5"/><rect class="d-cell" x="185" y="371" width="4" height="3" rx="0.5"/><rect class="d-cell" x="185" y="402" width="4" height="3" rx="0.5"/><rect class="d-cell" x="194" y="371" width="4" height="3" rx="0.5"/><rect class="d-cell" x="194" y="402" width="4" height="3" rx="0.5"/><rect class="d-cell d-cell--soft" x="77" y="377" width="27.25" height="22" rx="1"/><rect class="d-cell d-cell--soft" x="109.25" y="377" width="27.25" height="22" rx="1"/><rect class="d-cell d-cell--soft" x="141.5" y="377" width="27.25" height="22" rx="1"/><rect class="d-cell d-cell--soft" x="173.75" y="377" width="27.25" height="22" rx="1"/><path class="d-glyph-fill" d="M119.88 383 l8 5 l-8 5 z"/><text class="d-role" x="74" y="346">AYK On Tech</text><text class="d-term" x="74" y="359">Media engine</text></g><g class="d-block" data-b="cloud" style="--n:5"><rect class="d-block-bg" x="226" y="324" width="190" height="92" rx="3"/><line class="d-lane" x1="234" y1="372" x2="408" y2="372"/><rect class="d-cell" x="240" y="369.5" width="8" height="5" rx="1"/><rect class="d-cell" x="271.6" y="369.5" width="8" height="5" rx="1"/><rect class="d-cell" x="303.2" y="369.5" width="8" height="5" rx="1"/><rect class="d-cell" x="334.8" y="369.5" width="8" height="5" rx="1"/><rect class="d-cell" x="366.4" y="369.5" width="8" height="5" rx="1"/><rect class="d-cell" x="398" y="369.5" width="8" height="5" rx="1"/><line class="d-lane" x1="234" y1="380" x2="408" y2="380"/><rect class="d-cell" x="247" y="377.5" width="8" height="5" rx="1"/><rect class="d-cell" x="278.6" y="377.5" width="8" height="5" rx="1"/><rect class="d-cell" x="310.2" y="377.5" width="8" height="5" rx="1"/><rect class="d-cell" x="341.8" y="377.5" width="8" height="5" rx="1"/><rect class="d-cell" x="373.4" y="377.5" width="8" height="5" rx="1"/><line class="d-lane" x1="234" y1="388" x2="408" y2="388"/><rect class="d-cell" x="240" y="385.5" width="8" height="5" rx="1"/><rect class="d-cell" x="271.6" y="385.5" width="8" height="5" rx="1"/><rect class="d-cell" x="303.2" y="385.5" width="8" height="5" rx="1"/><rect class="d-cell" x="334.8" y="385.5" width="8" height="5" rx="1"/><rect class="d-cell" x="366.4" y="385.5" width="8" height="5" rx="1"/><rect class="d-cell" x="398" y="385.5" width="8" height="5" rx="1"/><line class="d-lane" x1="234" y1="396" x2="408" y2="396"/><rect class="d-cell" x="247" y="393.5" width="8" height="5" rx="1"/><rect class="d-cell" x="278.6" y="393.5" width="8" height="5" rx="1"/><rect class="d-cell" x="310.2" y="393.5" width="8" height="5" rx="1"/><rect class="d-cell" x="341.8" y="393.5" width="8" height="5" rx="1"/><rect class="d-cell" x="373.4" y="393.5" width="8" height="5" rx="1"/><line class="d-lane" x1="234" y1="404" x2="408" y2="404"/><rect class="d-cell" x="240" y="401.5" width="8" height="5" rx="1"/><rect class="d-cell" x="271.6" y="401.5" width="8" height="5" rx="1"/><rect class="d-cell" x="303.2" y="401.5" width="8" height="5" rx="1"/><rect class="d-cell" x="334.8" y="401.5" width="8" height="5" rx="1"/><rect class="d-cell" x="366.4" y="401.5" width="8" height="5" rx="1"/><rect class="d-cell" x="398" y="401.5" width="8" height="5" rx="1"/><text class="d-role" x="236" y="346">Cloud</text><text class="d-term" x="236" y="359">I/O and fabric</text></g><g class="d-fid"><line x1="32" y1="37" x2="42" y2="37"/><line x1="37" y1="32" x2="37" y2="42"/><circle cx="37" cy="37" r="2.5"/></g><g class="d-fid"><line x1="438" y1="37" x2="448" y2="37"/><line x1="443" y1="32" x2="443" y2="42"/><circle cx="443" cy="37" r="2.5"/></g><g class="d-fid"><line x1="32" y1="443" x2="42" y2="443"/><line x1="37" y1="438" x2="37" y2="448"/><circle cx="37" cy="443" r="2.5"/></g><g class="d-doodle"><path d="M439 450 q-1 -6 4 -8 q5 -2 8 1 q3 3 1 7 q-2 3 -7 3 q-5 0 -6 -3 z"/><path class="d-doodle-crack" d="M444 444 l2 3 l-1 3"/></g></g><g class="d-rock" aria-hidden="true"><path class="d-r1" d="M96 300 L150 170 L238 128 L262 236 L170 330 Z"/><path class="d-r2" d="M238 128 L332 140 L392 214 L262 236 Z"/><path class="d-r3" d="M262 236 L392 214 L404 310 L318 372 Z"/><path class="d-r4" d="M170 330 L262 236 L318 372 L214 392 Z"/><path class="d-r2" d="M96 300 L170 330 L214 392 L128 370 Z"/><path class="d-r3" d="M150 170 L196 120 L238 128 Z"/><path class="d-r1" d="M318 372 L404 310 L388 352 Z"/></g></svg>
+                                    <div class="die-hits" role="group" aria-label="Parts of the chip">
+                                        <button class="die-hit" type="button" data-block="software" aria-controls="die-panel" aria-pressed="false" style="--x:13.333%;--y:13.333%;--w:41.667%;--h:29.167%"><span class="visually-hidden">Software: CPU cores</span></button>
+                            <button class="die-hit" type="button" data-block="ai" aria-controls="die-panel" aria-pressed="false" style="--x:57.5%;--y:13.333%;--w:29.167%;--h:29.167%"><span class="visually-hidden">AI: Neural engine</span></button>
+                            <button class="die-hit" type="button" data-block="cache" aria-controls="die-panel" aria-pressed="false" style="--x:13.333%;--y:45%;--w:48.333%;--h:20%"><span class="visually-hidden">Learning: Cache</span></button>
+                            <button class="die-hit" type="button" data-block="security" aria-controls="die-panel" aria-pressed="false" style="--x:64.167%;--y:45%;--w:22.5%;--h:20%"><span class="visually-hidden">Security: Secure enclave</span></button>
+                            <button class="die-hit" type="button" data-block="media" aria-controls="die-panel" aria-pressed="false" style="--x:13.333%;--y:67.5%;--w:31.25%;--h:19.167%"><span class="visually-hidden">AYK On Tech: Media engine</span></button>
+                            <button class="die-hit" type="button" data-block="cloud" aria-controls="die-panel" aria-pressed="false" style="--x:47.083%;--y:67.5%;--w:39.583%;--h:19.167%"><span class="visually-hidden">Cloud: I/O and fabric</span></button>
+                            <button class="die-hit die-hit--doodle" type="button" data-doodle aria-controls="doodle-note" style="--x:89.583%;--y:89.583%;--w:6.25%;--h:6.25%"><span class="visually-hidden">Something tiny in the corner of the chip</span></button>
+                                    </div>
+                                </figure>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="story-visual">
+                        <canvas class="story-canvas" aria-hidden="true"></canvas>
+                        <div class="story-poster" aria-hidden="true"><svg viewBox="80 108 340 300" xmlns="http://www.w3.org/2000/svg"><path class="d-r1" d="M96 300 L150 170 L238 128 L262 236 L170 330 Z"/><path class="d-r2" d="M238 128 L332 140 L392 214 L262 236 Z"/><path class="d-r3" d="M262 236 L392 214 L404 310 L318 372 Z"/><path class="d-r4" d="M170 330 L262 236 L318 372 L214 392 Z"/><path class="d-r2" d="M96 300 L170 330 L214 392 L128 370 Z"/><path class="d-r3" d="M150 170 L196 120 L238 128 Z"/><path class="d-r1" d="M318 372 L404 310 L388 352 Z"/></svg></div>
+                        <p class="drag-hint" aria-hidden="true">Drag to turn it</p>
+                    </div>
+                </div>
+
+                <nav class="rail wrap" aria-label="Story steps">
+                    <ol class="rail-list">
+                        <li><button class="rail-btn" type="button" data-goto="1">Patthar</button></li>
+                        <li><button class="rail-btn" type="button" data-goto="2">Silicon</button></li>
+                        <li><button class="rail-btn" type="button" data-goto="3">Wafer</button></li>
+                        <li><button class="rail-btn" type="button" data-goto="4">Die</button></li>
+                        <li><button class="rail-btn" type="button" data-goto="5">Processor</button></li>
+                    </ol>
+                </nav>
+            </div>
+        </section>
+
+        <!-- The series -->
+        <section class="series" id="videos" aria-labelledby="series-title">
+            <div class="wrap">
+                <div class="series-head">
+                    <div class="series-intro">
+                        <h2 id="series-title">Patthar se Processor Tak</h2>
+                        <p class="series-sub">How humans taught a rock to think. Eleven parts, from raw silicon to the chip in your phone.</p>
+                        <p>I started AYK On Tech to help people understand technology itself, not to unbox gadgets. I speak English fluently, but I record in Urdu, the language most of my audience speaks, and keep every word on screen in English so the videos still work when YouTube dubs them.</p>
+                    </div>
+                    <div class="series-side">
+                        <p class="series-stat"><span class="series-stat-num" data-stat="series-views">257K</span> views on YouTube, and many more on Instagram.</p>
+                        <div class="series-links">
+                            <a class="btn btn-solid" href="https://www.youtube.com/playlist?list=PLWU9rOBneeiY" target="_blank" rel="noopener">Watch on YouTube</a>
+                            <a class="btn btn-line" href="https://www.instagram.com/ayk.ontech/" target="_blank" rel="noopener">Watch on Instagram</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reel">
+                    <button class="reel-nav reel-nav--prev" type="button" aria-label="Scroll to earlier parts" data-reel="-1">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
+                    </button>
+                    <ol class="reel-track" id="reel-track">
+                        <li class="ep">
+                            <div class="ep-screen">
+                                <button class="ep-play" type="button" data-video="84rJMTrwZPw" aria-label="Play Part 1: Hum Ne Pathar Ko Sochna Sikha Diya">
+                                    <img src="https://i.ytimg.com/vi/84rJMTrwZPw/oar2.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&amp;rs=AOn4CLDa06zxLovefkoNiZJ-b20m91bX4g" alt="" width="405" height="720" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/84rJMTrwZPw/oar2.jpg'">
+                                    <span class="ep-play-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" /></svg></span>
+                                </button>
+                            </div>
+                            <div class="ep-meta">
+                                <p class="ep-part">Part 1</p>
+                                <h3 class="ep-title" lang="ur-Latn">Hum Ne Pathar Ko Sochna Sikha Diya</h3>
+                                <p class="ep-en">We taught a rock to think</p>
+                                <p class="ep-views"><span data-views="84rJMTrwZPw">5.5K</span> views</p>
+                            </div>
+                        </li>
+                        <li class="ep">
+                            <div class="ep-screen">
+                                <button class="ep-play" type="button" data-video="hTObYmAMNmk" aria-label="Play Part 2: Transistor Asal Mein Hai Kya?">
+                                    <img src="https://i.ytimg.com/vi/hTObYmAMNmk/sardefault.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&amp;rs=AOn4CLDNDFuIJqW5ADMjucBCwY3Lt2dRWg" alt="" width="405" height="720" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/hTObYmAMNmk/oar2.jpg'">
+                                    <span class="ep-play-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" /></svg></span>
+                                </button>
+                            </div>
+                            <div class="ep-meta">
+                                <p class="ep-part">Part 2</p>
+                                <h3 class="ep-title" lang="ur-Latn">Transistor Asal Mein Hai Kya?</h3>
+                                <p class="ep-en">What is a transistor, really?</p>
+                                <p class="ep-views"><span data-views="hTObYmAMNmk">7.2K</span> views</p>
+                            </div>
+                        </li>
+                        <li class="ep">
+                            <div class="ep-screen">
+                                <button class="ep-play" type="button" data-video="SoDmP5R_13I" aria-label="Play Part 3: Transistor Itna Chhota Kaise Hua?">
+                                    <img src="https://i.ytimg.com/vi/SoDmP5R_13I/oar2.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&amp;rs=AOn4CLBobIhntjbHr8u8zDmnDQa2BHUtaw" alt="" width="405" height="720" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/SoDmP5R_13I/oar2.jpg'">
+                                    <span class="ep-play-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" /></svg></span>
+                                </button>
+                            </div>
+                            <div class="ep-meta">
+                                <p class="ep-part">Part 3</p>
+                                <h3 class="ep-title" lang="ur-Latn">Transistor Itna Chhota Kaise Hua?</h3>
+                                <p class="ep-en">How did transistors get so small?</p>
+                                <p class="ep-views"><span data-views="SoDmP5R_13I">156K</span> views</p>
+                            </div>
+                        </li>
+                        <li class="ep">
+                            <div class="ep-screen">
+                                <button class="ep-play" type="button" data-video="16q97qYF68c" aria-label="Play Part 4: CPU, GPU Aur NPU Mein Farq Kya Hai?">
+                                    <img src="https://i.ytimg.com/vi/16q97qYF68c/oar2.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&amp;rs=AOn4CLD-3aaJXKu-zgcANGZvkDcX0E0-EA" alt="" width="405" height="720" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/16q97qYF68c/oar2.jpg'">
+                                    <span class="ep-play-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" /></svg></span>
+                                </button>
+                            </div>
+                            <div class="ep-meta">
+                                <p class="ep-part">Part 4</p>
+                                <h3 class="ep-title" lang="ur-Latn">CPU, GPU Aur NPU Mein Farq Kya Hai?</h3>
+                                <p class="ep-en">What's the difference between a CPU, GPU and NPU?</p>
+                                <p class="ep-views"><span data-views="16q97qYF68c">13K</span> views</p>
+                            </div>
+                        </li>
+                        <li class="ep">
+                            <div class="ep-screen">
+                                <button class="ep-play" type="button" data-video="LG6UUBsPgRI" aria-label="Play Part 5: “Designed by Apple” Ka Asal Matlab Kya Hai?">
+                                    <img src="https://i.ytimg.com/vi/LG6UUBsPgRI/hq720.jpg?sqp=-oaymwEoCJUDENAFSFryq4qpAxoIARUAAIhC0AEB2AEB4gEKCBgQAhgGOAFAAQ==&amp;rs=AOn4CLAgrRPhDeTjCkihdX1Y-_DlMyrhjQ" alt="" width="405" height="720" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/LG6UUBsPgRI/oar2.jpg'">
+                                    <span class="ep-play-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" /></svg></span>
+                                </button>
+                            </div>
+                            <div class="ep-meta">
+                                <p class="ep-part">Part 5</p>
+                                <h3 class="ep-title" lang="ur-Latn">“Designed by Apple” Ka Asal Matlab Kya Hai?</h3>
+                                <p class="ep-en">What does “Designed by Apple” actually mean?</p>
+                                <p class="ep-views"><span data-views="LG6UUBsPgRI">8.9K</span> views</p>
+                            </div>
+                        </li>
+                        <li class="ep">
+                            <div class="ep-screen">
+                                <button class="ep-play" type="button" data-video="MYwuCAFdc-w" aria-label="Play Part 6: Chip Ka Design Banta Kaise Hai?">
+                                    <img src="https://i.ytimg.com/vi/MYwuCAFdc-w/oar2.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&amp;rs=AOn4CLDcnhCebQOOUqAa8_54s0P1xXFKvQ" alt="" width="405" height="720" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/MYwuCAFdc-w/oar2.jpg'">
+                                    <span class="ep-play-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" /></svg></span>
+                                </button>
+                            </div>
+                            <div class="ep-meta">
+                                <p class="ep-part">Part 6</p>
+                                <h3 class="ep-title" lang="ur-Latn">Chip Ka Design Banta Kaise Hai?</h3>
+                                <p class="ep-en">How is a chip designed?</p>
+                                <p class="ep-views"><span data-views="MYwuCAFdc-w">7.7K</span> views</p>
+                            </div>
+                        </li>
+                        <li class="ep">
+                            <div class="ep-screen">
+                                <button class="ep-play" type="button" data-video="jfomgebzpaw" aria-label="Play Part 7: Why Are Phone Chips Made of Silicon?">
+                                    <img src="https://i.ytimg.com/vi/jfomgebzpaw/oar2.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&amp;rs=AOn4CLC45GqvfXUZtO2k2JIJrudxZxQTbA" alt="" width="405" height="720" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/jfomgebzpaw/oar2.jpg'">
+                                    <span class="ep-play-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" /></svg></span>
+                                </button>
+                            </div>
+                            <div class="ep-meta">
+                                <p class="ep-part">Part 7</p>
+                                <h3 class="ep-title">Why Are Phone Chips Made of Silicon?</h3>
+                                <p class="ep-views"><span data-views="jfomgebzpaw">5.7K</span> views</p>
+                            </div>
+                        </li>
+                        <li class="ep">
+                            <div class="ep-screen">
+                                <button class="ep-play" type="button" data-video="A13EhsKxyxc" aria-label="Play Part 8: Why Can’t China Copy This Machine?">
+                                    <img src="https://i.ytimg.com/vi/A13EhsKxyxc/oar2.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&amp;rs=AOn4CLA7l_asGpQvrdWtvm1pANhNGZ_07Q" alt="" width="405" height="720" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/A13EhsKxyxc/oar2.jpg'">
+                                    <span class="ep-play-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" /></svg></span>
+                                </button>
+                            </div>
+                            <div class="ep-meta">
+                                <p class="ep-part">Part 8</p>
+                                <h3 class="ep-title">Why Can’t China Copy This Machine?</h3>
+                                <p class="ep-views"><span data-views="A13EhsKxyxc">20K</span> views</p>
+                            </div>
+                        </li>
+                        <li class="ep">
+                            <div class="ep-screen">
+                                <button class="ep-play" type="button" data-video="QXtQaM3bsmw" aria-label="Play Part 9: Why Is Your Phone’s Chip Called 2nm?">
+                                    <img src="https://i.ytimg.com/vi/QXtQaM3bsmw/hq720.jpg?sqp=-oaymwEoCJUDENAFSFryq4qpAxoIARUAAIhC0AEB2AEB4gEKCBgQAhgGOAFAAQ==&amp;rs=AOn4CLCP33qJZQtwyNV2RX4d8l49aj5IBA" alt="" width="405" height="720" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/QXtQaM3bsmw/oar2.jpg'">
+                                    <span class="ep-play-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" /></svg></span>
+                                </button>
+                            </div>
+                            <div class="ep-meta">
+                                <p class="ep-part">Part 9</p>
+                                <h3 class="ep-title">Why Is Your Phone’s Chip Called 2nm?</h3>
+                                <p class="ep-views"><span data-views="QXtQaM3bsmw">10K</span> views</p>
+                            </div>
+                        </li>
+                        <li class="ep">
+                            <div class="ep-screen">
+                                <button class="ep-play" type="button" data-video="aYmsJfL3oks" aria-label="Play Part 10: How Did TSMC Get Ahead of Everyone?">
+                                    <img src="https://i.ytimg.com/vi/aYmsJfL3oks/hq720.jpg?sqp=-oaymwEoCJUDENAFSFryq4qpAxoIARUAAIhC0AEB2AEB4gEKCBgQAhgGOAFAAQ==&amp;rs=AOn4CLDu59lROzT_ufu241MJu5vZJfNy4Q" alt="" width="405" height="720" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/aYmsJfL3oks/oar2.jpg'">
+                                    <span class="ep-play-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" /></svg></span>
+                                </button>
+                            </div>
+                            <div class="ep-meta">
+                                <p class="ep-part">Part 10</p>
+                                <h3 class="ep-title">How Did TSMC Get Ahead of Everyone?</h3>
+                                <p class="ep-views"><span data-views="aYmsJfL3oks">18K</span> views</p>
+                            </div>
+                        </li>
+                        <li class="ep">
+                            <div class="ep-screen">
+                                <button class="ep-play" type="button" data-video="Npf3kef0k04" aria-label="Play Final part: Kya Hum Dobara Chip Bana Payenge?">
+                                    <img src="https://i.ytimg.com/vi/Npf3kef0k04/hq720.jpg?sqp=-oaymwEoCJUDENAFSFryq4qpAxoIARUAAIhC0AEB2AEB4gEKCBgQAhgGOAFAAQ==&amp;rs=AOn4CLBkthv3ZPaG50VHhOrmzsbsl6CfCA" alt="" width="405" height="720" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/Npf3kef0k04/oar2.jpg'">
+                                    <span class="ep-play-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" /></svg></span>
+                                </button>
+                            </div>
+                            <div class="ep-meta">
+                                <p class="ep-part">Final part</p>
+                                <h3 class="ep-title" lang="ur-Latn">Kya Hum Dobara Chip Bana Payenge?</h3>
+                                <p class="ep-en">Could we ever make chips again?</p>
+                                <p class="ep-views"><span data-views="Npf3kef0k04">5.8K</span> views</p>
+                            </div>
+                        </li>
+                    </ol>
+                    <button class="reel-nav reel-nav--next" type="button" aria-label="Scroll to later parts" data-reel="1">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Things I've built -->
+        <section class="work" id="work" aria-labelledby="work-title">
+            <div class="wrap work-inner">
+                <div class="work-head">
+                    <h2 id="work-title">Things I've built</h2>
+                    <p>Some still run. Two I shut down on purpose.</p>
+                </div>
+
+                <div class="work-lists">
+                    <ul class="builds">
+                        <li>
+                            <a class="build" href="https://github.com/Ahmadkhattak1/awesome-downloader" target="_blank" rel="noopener">
+                                <span class="build-icon"><img src="public/projects/awesome-downloader.png" alt="" width="160" height="160" loading="lazy" decoding="async"></span>
+                                <span class="build-text">
+                                    <span class="build-name">Awesome Downloader</span>
+                                    <span class="build-desc">A free, open-source download manager for Windows that also grabs video from your browser.</span>
                                 </span>
-                                <span class="hero-proof-divider" aria-hidden="true"></span>
-                                <span class="hero-proof-stat">10+ products shipped</span>
-                            </div>
-                        </div>
-                        <div class="hero-actions-group hero-cta animate-fade-up delay-5">
-                            <a href="#contact" class="btn btn-primary cursor-lets-work">Let's work together</a>
-                            <a href="#projects" class="btn btn-secondary cursor-see-my-work">See my work</a>
-                        </div>
-                    </div>
-                    <div class="hero-visual animate-fade-up delay-2">
-                        <div class="hero-visual-wrapper">
-                            <div class="profile-container cursor-photo">
-                                <div class="profile-frame">
-                                    <img src="public/profile-hero.webp" alt="Ahmad Yaseen" class="profile-photo" width="900" height="1125" fetchpriority="high">
-                                </div>
-                                <div class="profile-accent"></div>
-                            </div>
-                        </div>
-                    </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="build" href="https://github.com/Ahmadkhattak1/teleprompter-ios" target="_blank" rel="noopener">
+                                <span class="build-icon"><img src="public/projects/ayk-teleprompter.png" alt="" width="160" height="160" loading="lazy" decoding="async"></span>
+                                <span class="build-text">
+                                    <span class="build-name">AYK Teleprompter</span>
+                                    <span class="build-desc">The iPhone teleprompter camera I built to record my own videos, in up to 4K at 60fps.</span>
+                                </span>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="build" href="https://screenchat.ahmadyaseen.com" target="_blank" rel="noopener">
+                                <span class="build-icon"><img src="public/projects/screenchat.png" alt="" width="128" height="128" loading="lazy" decoding="async"></span>
+                                <span class="build-text">
+                                    <span class="build-name">ScreenChat</span>
+                                    <span class="build-desc">A Chrome extension that lets you talk to an AI about whatever is on your screen.</span>
+                                </span>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="build" href="https://github.com/Ahmadkhattak1/scrapify-extension" target="_blank" rel="noopener">
+                                <span class="build-icon"><img src="public/projects/scrapify.png" alt="" width="160" height="160" loading="lazy" decoding="async"></span>
+                                <span class="build-text">
+                                    <span class="build-name">Scrapify</span>
+                                    <span class="build-desc">A Chrome extension that collects business leads from Google Maps listings.</span>
+                                </span>
+                            </a>
+                        </li>
+                        <li>
+                            <a class="build" href="https://liveboard-zeta.vercel.app/" target="_blank" rel="noopener">
+                                <span class="build-icon"><img src="public/projects/Liveboard.png" alt="" width="160" height="160" loading="lazy" decoding="async"></span>
+                                <span class="build-text">
+                                    <span class="build-name">LiveBoard</span>
+                                    <span class="build-desc">A realtime shared whiteboard I built in college, because we used one all the time.</span>
+                                </span>
+                            </a>
+                        </li>
+                    </ul>
+
+                    <h3 class="retired-title">Retired, on purpose</h3>
+                    <ul class="builds builds--retired">
+                        <li class="build">
+                            <span class="build-icon"><img src="public/projects/stumbnail.png" alt="" width="160" height="160" loading="lazy" decoding="async"></span>
+                            <span class="build-text">
+                                <span class="build-name">Stumbnail</span>
+                                <span class="build-desc">An AI thumbnail generator that put several image models in one place, with paying users.</span>
+                                <span class="build-note">I shut it down once ChatGPT got good at images. Nobody needed the models stitched together anymore, and I'd rather stop on time than drag it on.</span>
+                            </span>
+                        </li>
+                        <li class="build">
+                            <span class="build-icon"><img src="public/projects/Clawpilot.svg" alt="" width="160" height="160" loading="lazy" decoding="async"></span>
+                            <span class="build-text">
+                                <span class="build-name">ClawPilot</span>
+                                <span class="build-desc">Managed machines for running OpenClaw and Hermes AI agents.</span>
+                                <span class="build-note">People needed these bots hosted for a while. When that need faded, I stopped the service.</span>
+                            </span>
+                        </li>
+                    </ul>
                 </div>
             </div>
         </section>
 
-        <!-- Projects Section -->
-        <section class="section projects" id="projects">
-            <div class="container">
-                <div class="projects-header">
-                    <div class="projects-heading reveal">
-                        <span class="projects-eyebrow">Selected work</span>
-                        <h2 class="projects-title">Cloud-backed <span class="headline-fade">products</span></h2>
-                        <div class="projects-logo-strip reveal reveal-left" aria-label="Product logos">
-                            <a href="https://stumbnail.com" target="_blank" rel="noopener noreferrer"
-                                class="projects-logo-pill cursor-generic-button" aria-label="Stumbnail" title="Stumbnail">
-                                <img src="public/projects/stumbnail.png" alt="Stumbnail logo"
-                                    class="projects-logo-pill-image">
-                            </a>
-                            <a href="https://screenchat.ahmadyaseen.com" target="_blank"
-                                rel="noopener noreferrer" class="projects-logo-pill cursor-generic-button" aria-label="ScreenChat"
-                                title="ScreenChat">
-                                <img src="public/projects/screenchat.png" alt="ScreenChat logo"
-                                    class="projects-logo-pill-image">
-                            </a>
-                            <a href="https://clawpilot.app" target="_blank" rel="noopener noreferrer"
-                                class="projects-logo-pill cursor-generic-button" aria-label="ClawPilot" title="ClawPilot">
-                                <img src="public/projects/Clawpilot.svg" alt="ClawPilot logo"
-                                    class="projects-logo-pill-image">
-                            </a>
-                            <a href="https://liveboard-zeta.vercel.app/" target="_blank" rel="noopener noreferrer"
-                                class="projects-logo-pill cursor-generic-button" aria-label="LiveBoard" title="LiveBoard">
-                                <img src="public/projects/Liveboard.png" alt="LiveBoard logo"
-                                    class="projects-logo-pill-image">
-                            </a>
-                            <a href="https://github.com/Ahmadkhattak1/scrapify-extension" target="_blank"
-                                rel="noopener noreferrer" class="projects-logo-pill cursor-generic-button" aria-label="Scrapify"
-                                title="Scrapify">
-                                <span class="projects-logo-pill-image projects-logo-pill-image--emoji"
-                                    aria-hidden="true">&#128450;&#65039;</span>
-                            </a>
-                            <a href="https://ezmoji.ahmadyaseen.com" target="_blank"
-                                rel="noopener noreferrer" class="projects-logo-pill cursor-generic-button" aria-label="Ezmoji"
-                                title="Ezmoji">
-                                <img src="public/projects/ezmoji.png" alt="Ezmoji logo"
-                                    class="projects-logo-pill-image">
-                            </a>
-                            <a href="https://github.com/Ahmadkhattak1/awesome-downloader" target="_blank"
-                                rel="noopener noreferrer" class="projects-logo-pill cursor-generic-button"
-                                aria-label="Awesome Downloader" title="Awesome Downloader">
-                                <img src="public/projects/awesome-downloader.png" alt="Awesome Downloader logo"
-                                    class="projects-logo-pill-image">
-                            </a>
-                            <a href="https://github.com/Ahmadkhattak1/teleprompter-ios" target="_blank"
-                                rel="noopener noreferrer" class="projects-logo-pill cursor-generic-button"
-                                aria-label="AYK Teleprompter" title="AYK Teleprompter">
-                                <img src="public/projects/ayk-teleprompter.png" alt="AYK Teleprompter logo"
-                                    class="projects-logo-pill-image">
-                            </a>
-                        </div>
+        <!-- Contact -->
+        <section class="contact" id="contact" aria-labelledby="contact-title">
+            <div class="wrap contact-inner">
+                <div class="contact-text">
+                    <img class="contact-avatar" src="public/avatar.webp" alt="Ahmad Yaseen" width="72" height="72" loading="lazy" decoding="async">
+                    <h2 id="contact-title">Say hi</h2>
+                    <p>Email is the fastest way to reach me.</p>
+                    <p class="email-line">
+                        <a class="email" href="mailto:hi@ahmadyaseen.com">hi@ahmadyaseen.com</a>
+                        <button class="copy" type="button" data-copy="hi@ahmadyaseen.com">Copy</button>
+                        <span class="copy-status" role="status"></span>
+                    </p>
+                    <ul class="elsewhere">
+                        <li><a href="https://github.com/ahmadkhattak1" target="_blank" rel="noopener">GitHub</a></li>
+                        <li><a href="https://www.linkedin.com/in/AhmadYKhattak/" target="_blank" rel="noopener">LinkedIn</a></li>
+                        <li><a href="https://x.com/AhmadYKhattak" target="_blank" rel="noopener">X</a></li>
+                        <li><a href="https://www.tiktok.com/@ayk.ontech" target="_blank" rel="noopener">TikTok</a></li>
+                        <li><a href="https://www.facebook.com/ayk.ontech" target="_blank" rel="noopener">Facebook</a></li>
+                    </ul>
+                </div>
+
+                <form class="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/?sent=1#contact">
+                    <input type="hidden" name="form-name" value="contact">
+                    <p class="visually-hidden"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+                    <div class="field-row">
+                        <label class="field">
+                            <span class="field-label">Name</span>
+                            <input type="text" name="name" autocomplete="name" required>
+                        </label>
+                        <label class="field">
+                            <span class="field-label">Email</span>
+                            <input type="email" name="email" autocomplete="email" required>
+                        </label>
                     </div>
-                </div>
-
-                <div class="projects-carousel reveal">
-                    <button type="button" class="projects-nav projects-nav--prev cursor-generic-button" data-projects-nav="prev"
-                        aria-label="Show previous product" aria-controls="projectsTrack">
-                        <span aria-hidden="true">&#8249;</span>
-                    </button>
-                    <button type="button" class="projects-nav projects-nav--next cursor-generic-button" data-projects-nav="next"
-                        aria-label="Show next product" aria-controls="projectsTrack">
-                        <span aria-hidden="true">&#8250;</span>
-                    </button>
-
-                    <div class="projects-grid cursor-draggable" id="projectsTrack" data-projects-track tabindex="0"
-                        aria-label="Scrollable product cards">
-                        <article class="project-item" data-project-card>
-                            <a href="https://stumbnail.com" target="_blank" rel="noopener noreferrer" class="project-card cursor-open">
-                                <div class="project-card-surface">
-                                    <div class="project-media project-media--screenshot">
-                                        <img loading="lazy" decoding="async" width="1280" height="853" src="public/projects/screenshots/stumbnail.webp"
-                                            alt="Stumbnail thumbnail generator dashboard preview">
-                                    </div>
-                                    <div class="project-content">
-                                        <div class="project-meta">
-                                            <img src="public/projects/stumbnail.png" alt="Stumbnail logo" loading="lazy" decoding="async"
-                                                class="project-logo project-logo--light">
-                                            <div class="project-meta-text">
-                                                <h3 class="project-name">Stumbnail</h3>
-                                            </div>
-                                        </div>
-                                        <p class="project-desc">Paid AI SaaS shipped end-to-end with production workflows.</p>
-                                        <div class="project-tags" aria-label="Stumbnail focus areas">
-                                            <span>AI SaaS</span>
-                                            <span>Production</span>
-                                            <span>Payments</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </a>
-                        </article>
-
-                        <article class="project-item" data-project-card>
-                            <a href="https://github.com/Ahmadkhattak1/awesome-downloader" target="_blank" rel="noopener noreferrer" class="project-card cursor-open">
-                                <div class="project-card-surface">
-                                    <div class="project-media project-media--logo">
-                                        <div class="project-media-badge">
-                                            <img src="public/projects/awesome-downloader.png" alt="" class="project-logo project-logo--large" loading="lazy" decoding="async">
-                                        </div>
-                                    </div>
-                                    <div class="project-content">
-                                        <div class="project-meta">
-                                            <img src="public/projects/awesome-downloader.png" alt="Awesome Downloader logo" class="project-logo" loading="lazy" decoding="async">
-                                            <div class="project-meta-text">
-                                                <h3 class="project-name">Awesome Downloader</h3>
-                                            </div>
-                                        </div>
-                                        <p class="project-desc">Open-source Windows download manager with parallel downloads, scheduling, and browser video capture.</p>
-                                        <div class="project-tags" aria-label="Awesome Downloader focus areas">
-                                            <span>Open source</span>
-                                            <span>Electron</span>
-                                            <span>Browser extension</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </a>
-                        </article>
-
-                        <article class="project-item" data-project-card>
-                            <a href="https://github.com/Ahmadkhattak1/teleprompter-ios" target="_blank" rel="noopener noreferrer" class="project-card cursor-open">
-                                <div class="project-card-surface">
-                                    <div class="project-media project-media--logo">
-                                        <div class="project-media-badge">
-                                            <img src="public/projects/ayk-teleprompter.png" alt="" class="project-logo project-logo--large" loading="lazy" decoding="async">
-                                        </div>
-                                    </div>
-                                    <div class="project-content">
-                                        <div class="project-meta">
-                                            <img src="public/projects/ayk-teleprompter.png" alt="AYK Teleprompter logo" class="project-logo" loading="lazy" decoding="async">
-                                            <div class="project-meta-text">
-                                                <h3 class="project-name">AYK Teleprompter</h3>
-                                            </div>
-                                        </div>
-                                        <p class="project-desc">iPhone teleprompter camera app: 4K 60 recording, pro camera controls, and a draggable script box.</p>
-                                        <div class="project-tags" aria-label="AYK Teleprompter focus areas">
-                                            <span>iOS</span>
-                                            <span>SwiftUI</span>
-                                            <span>AVFoundation</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </a>
-                        </article>
-
-                        <article class="project-item" data-project-card>
-                            <a href="https://screenchat.ahmadyaseen.com" target="_blank"
-                                rel="noopener noreferrer" class="project-card cursor-open">
-                                <div class="project-card-surface">
-                                    <div class="project-media project-media--screenshot">
-                                        <img loading="lazy" decoding="async" width="1280" height="853" src="public/projects/screenshots/Screenchat-hero.webp"
-                                            alt="ScreenChat browser extension preview">
-                                    </div>
-                                    <div class="project-content">
-                                        <div class="project-meta">
-                                            <img src="public/projects/screenchat.png" alt="ScreenChat logo" loading="lazy" decoding="async"
-                                                class="project-logo project-logo--light">
-                                            <div class="project-meta-text">
-                                                <h3 class="project-name">ScreenChat</h3>
-                                            </div>
-                                        </div>
-                                        <p class="project-desc">Browser agent with hosted app and API support.</p>
-                                        <div class="project-tags" aria-label="ScreenChat focus areas">
-                                            <span>Extension</span>
-                                            <span>API</span>
-                                            <span>AI workflow</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </a>
-                        </article>
-
-                        <article class="project-item" data-project-card>
-                            <a href="https://clawpilot.app" target="_blank" rel="noopener noreferrer" class="project-card cursor-open">
-                                <div class="project-card-surface">
-                                    <div class="project-media project-media--screenshot">
-                                        <img loading="lazy" decoding="async" width="1280" height="853" src="public/projects/screenshots/clawpilot-hero-page.webp"
-                                            alt="ClawPilot AI assistant platform preview">
-                                    </div>
-                                    <div class="project-content">
-                                        <div class="project-meta">
-                                            <img src="public/projects/Clawpilot.svg" alt="ClawPilot logo" loading="lazy" decoding="async"
-                                                class="project-logo project-logo--light">
-                                            <div class="project-meta-text">
-                                                <h3 class="project-name">ClawPilot</h3>
-                                            </div>
-                                        </div>
-                                        <p class="project-desc">Managed machines, agent runtimes, deployment, and availability.</p>
-                                        <div class="project-tags" aria-label="ClawPilot focus areas">
-                                            <span>Managed compute</span>
-                                            <span>Agent runtime</span>
-                                            <span>Ops</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </a>
-                        </article>
-
-                        <article class="project-item" data-project-card>
-                            <a href="https://liveboard-zeta.vercel.app/" target="_blank" rel="noopener noreferrer"
-                                class="project-card cursor-open">
-                                <div class="project-card-surface">
-                                    <div class="project-media project-media--screenshot">
-                                        <img loading="lazy" decoding="async" width="1280" height="853" src="public/projects/screenshots/liveboard.webp"
-                                            alt="LiveBoard collaborative whiteboard preview">
-                                    </div>
-                                    <div class="project-content">
-                                        <div class="project-meta">
-                                            <img src="public/projects/Liveboard.png" alt="LiveBoard logo" loading="lazy" decoding="async"
-                                                class="project-logo project-logo--light">
-                                            <div class="project-meta-text">
-                                                <h3 class="project-name">LiveBoard</h3>
-                                            </div>
-                                        </div>
-                                        <p class="project-desc">Realtime collaboration app with clean deployment.</p>
-                                        <div class="project-tags" aria-label="LiveBoard focus areas">
-                                            <span>Realtime</span>
-                                            <span>Collab</span>
-                                            <span>Deploy</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </a>
-                        </article>
-
-                        <article class="project-item" data-project-card>
-                            <a href="https://github.com/Ahmadkhattak1/scrapify-extension" target="_blank"
-                                rel="noopener noreferrer" class="project-card cursor-open">
-                                <div class="project-card-surface">
-                                    <div class="project-media project-media--logo">
-                                        <div class="project-media-badge">
-                                            <span class="project-logo project-logo--emoji project-logo--large"
-                                                aria-hidden="true">&#128450;&#65039;</span>
-                                        </div>
-                                    </div>
-                                    <div class="project-content">
-                                        <div class="project-meta">
-                                            <span class="project-logo project-logo--emoji" aria-hidden="true">&#128450;&#65039;</span>
-                                            <div class="project-meta-text">
-                                                <h3 class="project-name">Scrapify</h3>
-                                            </div>
-                                        </div>
-                                        <p class="project-desc">Lead-gen extension with a focused data collection workflow.</p>
-                                        <div class="project-tags" aria-label="Scrapify focus areas">
-                                            <span>Extension</span>
-                                            <span>Data flow</span>
-                                            <span>Automation</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </a>
-                        </article>
-
-                        <article class="project-item" data-project-card>
-                            <a href="https://ezmoji.ahmadyaseen.com" target="_blank"
-                                rel="noopener noreferrer" class="project-card cursor-open">
-                                <div class="project-card-surface">
-                                    <div class="project-media project-media--screenshot">
-                                        <img loading="lazy" decoding="async" width="1280" height="853" src="public/projects/screenshots/ezmoji.webp"
-                                            alt="Ezmoji browser extension preview">
-                                    </div>
-                                    <div class="project-content">
-                                        <div class="project-meta">
-                                            <img src="public/projects/ezmoji.png" alt="Ezmoji logo" loading="lazy" decoding="async"
-                                                class="project-logo project-logo--light">
-                                            <div class="project-meta-text">
-                                                <h3 class="project-name">Ezmoji</h3>
-                                            </div>
-                                        </div>
-                                        <p class="project-desc">Fast browser extension shipped as a live productivity tool.</p>
-                                        <div class="project-tags" aria-label="Ezmoji focus areas">
-                                            <span>Extension</span>
-                                            <span>UX</span>
-                                            <span>Live product</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </a>
-                        </article>
-
+                    <label class="field">
+                        <span class="field-label">Message</span>
+                        <textarea name="message" rows="5" required></textarea>
+                    </label>
+                    <div class="form-foot">
+                        <button class="btn btn-solid" type="submit">Send message</button>
+                        <p class="form-status" role="status"></p>
                     </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Creator Section -->
-        <section class="section creator" id="creator">
-            <div class="container">
-                <div class="creator-header reveal">
-                    <span class="creator-eyebrow">Off the clock</span>
-                    <h2 class="creator-title">AYK On <span class="headline-fade">Tech</span></h2>
-                    <p class="creator-intro">I make videos that explain technology and AI in plain language, in Urdu and English, for an audience across YouTube, Instagram, TikTok and Facebook.</p>
-                </div>
-                <div class="creator-links">
-                    <a href="https://www.youtube.com/@AykOnTech" target="_blank" rel="noopener noreferrer" class="creator-link reveal cursor-open">
-                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>
-                        <span class="creator-link-text">
-                            <span class="creator-link-name">YouTube</span>
-                            <span class="creator-link-handle">@AykOnTech</span>
-                        </span>
-                        <span class="creator-link-arrow" aria-hidden="true">↗</span>
-                    </a>
-                    <a href="https://www.instagram.com/ayk.ontech" target="_blank" rel="noopener noreferrer" class="creator-link reveal cursor-open">
-                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1.1.4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1.1.4-2.2.4-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1.1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1.1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 3.4a6.4 6.4 0 1 0 0 12.8 6.4 6.4 0 0 0 0-12.8zm0 10.6a4.2 4.2 0 1 1 0-8.4 4.2 4.2 0 0 1 0 8.4zm6.7-10.9a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0z"/></svg>
-                        <span class="creator-link-text">
-                            <span class="creator-link-name">Instagram</span>
-                            <span class="creator-link-handle">@ayk.ontech</span>
-                        </span>
-                        <span class="creator-link-arrow" aria-hidden="true">↗</span>
-                    </a>
-                    <a href="https://www.tiktok.com/@ayk.ontech" target="_blank" rel="noopener noreferrer" class="creator-link reveal cursor-open">
-                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.6 6.7a4.8 4.8 0 0 1-3.8-4.2V2h-3.4v13.6a2.9 2.9 0 1 1-2-2.7V9.4a6.3 6.3 0 1 0 5.4 6.2V8.7a8.2 8.2 0 0 0 4.8 1.5V6.8l-1-.1z"/></svg>
-                        <span class="creator-link-text">
-                            <span class="creator-link-name">TikTok</span>
-                            <span class="creator-link-handle">@ayk.ontech</span>
-                        </span>
-                        <span class="creator-link-arrow" aria-hidden="true">↗</span>
-                    </a>
-                    <a href="https://www.facebook.com/ayk.ontech" target="_blank" rel="noopener noreferrer" class="creator-link reveal cursor-open">
-                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.96.93-1.96 1.89v2.26h3.33l-.53 3.49h-2.8V24C19.6 23.1 24 18.1 24 12.07z"/></svg>
-                        <span class="creator-link-text">
-                            <span class="creator-link-name">Facebook</span>
-                            <span class="creator-link-handle">ayk.ontech</span>
-                        </span>
-                        <span class="creator-link-arrow" aria-hidden="true">↗</span>
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <!-- Journal Section -->
-        <section class="section journal" id="journal">
-            <div class="container">
-                <div class="journal-header reveal">
-                    <div>
-                        <span class="journal-eyebrow">Field notes</span>
-                        <h2 class="journal-title">Build <span class="headline-fade">journal</span></h2>
-                    </div>
-                    <a href="/journal.html" class="journal-view-all cursor-generic-button">See all entries <span aria-hidden="true">↗</span></a>
-                </div>
-                <a href="blog/highly-available-web-infrastructure.html" class="journal-feature reveal cursor-open">
-                    <div class="journal-feature-image">
-                        <img src="public/blog/images/Highly-available-web-app/diagram.webp" alt="AWS highly available web infrastructure architecture diagram" loading="lazy" decoding="async" width="1400" height="933">
-                        <span class="journal-feature-arrow" aria-hidden="true">↗</span>
-                    </div>
-                    <div class="journal-feature-copy">
-                        <div class="journal-feature-meta"><span>01</span><span>·</span><span>July 2026</span><span>·</span><span>12 min read</span></div>
-                        <h3>Building a Highly Available Web Infrastructure on AWS</h3>
-                        <p>A practical project journal about designing a multi-AZ AWS deployment with private EC2 instances, an Application Load Balancer, NAT Gateways, and Auto Scaling.</p>
-                        <span class="journal-read">Read project journal <span aria-hidden="true">→</span></span>
-                    </div>
-                </a>
-            </div>
-        </section>
-
-        <!-- Services Section -->
-        <section class="section services" id="services">
-            <div class="container">
-                <div class="services-header reveal">
-                    <span class="services-eyebrow"><span class="services-eyebrow-dot"></span>Capabilities</span>
-                    <h2 class="services-title">Cloud <span class="headline-fade">focus</span></h2>
-                    <span class="services-title-rule" aria-hidden="true"></span>
-                    <p class="services-intro">Practical work around shipping and operating SaaS systems.</p>
-                </div>
-                <div class="services-grid">
-                    <article class="service-card service-card--deploy reveal">
-                        <span class="service-index">01</span>
-                        <div class="service-info">
-                            <h3 class="service-name">Cloud deployment</h3>
-                            <span class="service-rule" aria-hidden="true"></span>
-                            <p class="service-desc">Hosting, releases, domains, SSL, and production setup.</p>
-                        </div>
-                        <div class="service-tags" aria-label="Cloud deployment focus">
-                            <span>Hosting</span>
-                            <span>DNS</span>
-                            <span>Releases</span>
-                        </div>
-                    </article>
-                    <article class="service-card service-card--runtime reveal">
-                        <span class="service-index">02</span>
-                        <div class="service-info">
-                            <h3 class="service-name">Compute &amp; runtime ops</h3>
-                            <span class="service-rule" aria-hidden="true"></span>
-                            <p class="service-desc">Managed machines, agent runtimes, and uptime follow-through.</p>
-                        </div>
-                        <div class="service-tags" aria-label="Runtime operations focus">
-                            <span>VMs</span>
-                            <span>Agents</span>
-                            <span>Uptime</span>
-                        </div>
-                    </article>
-                    <article class="service-card service-card--monitor reveal">
-                        <span class="service-index">03</span>
-                        <div class="service-info">
-                            <h3 class="service-name">Monitoring &amp; reliability</h3>
-                            <span class="service-rule" aria-hidden="true"></span>
-                            <p class="service-desc">Logs, health checks, practical alerts, and incident cleanup.</p>
-                        </div>
-                        <div class="service-tags" aria-label="Monitoring focus">
-                            <span>Logs</span>
-                            <span>Checks</span>
-                            <span>Alerts</span>
-                        </div>
-                    </article>
-                    <article class="service-card service-card--stack reveal">
-                        <span class="service-index">04</span>
-                        <div class="service-info">
-                            <h3 class="service-name">Full-stack delivery</h3>
-                            <span class="service-rule" aria-hidden="true"></span>
-                            <p class="service-desc">Dashboards, APIs, auth, databases, and product iteration.</p>
-                        </div>
-                        <div class="service-tags" aria-label="Full-stack delivery focus">
-                            <span>APIs</span>
-                            <span>Auth</span>
-                            <span>DB</span>
-                        </div>
-                    </article>
-                    <article class="service-card service-card--ai reveal">
-                        <span class="service-index">05</span>
-                        <div class="service-info">
-                            <h3 class="service-name">AI product infrastructure</h3>
-                            <span class="service-rule" aria-hidden="true"></span>
-                            <p class="service-desc">LLM and image workflows wired into real products.</p>
-                        </div>
-                        <div class="service-tags" aria-label="AI product infrastructure focus">
-                            <span>LLMs</span>
-                            <span>Images</span>
-                            <span>Workers</span>
-                        </div>
-                    </article>
-                    <article class="service-card service-card--security reveal">
-                        <span class="service-index">06</span>
-                        <div class="service-info">
-                            <h3 class="service-name">Security fundamentals</h3>
-                            <span class="service-rule" aria-hidden="true"></span>
-                            <p class="service-desc">IAM, access control, environment hygiene, and cost-aware setup.</p>
-                        </div>
-                        <div class="service-tags" aria-label="Security fundamentals focus">
-                            <span>IAM</span>
-                            <span>Envs</span>
-                            <span>Access</span>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <!-- Contact Section -->
-        <section class="section contact" id="contact">
-            <div class="contact-surface" id="contactSurface" aria-hidden="true"></div>
-            <div class="container">
-                <div class="contact-content reveal">
-                    <h2 class="contact-title">Let's build <span class="headline-fade">something that runs.</span></h2>
-                    <p class="contact-subtitle">Need a cloud-minded builder? Let's talk.</p>
-
-              <a href="mailto:hi@ahmadyaseen.com" class="contact-email cursor-copy-email" data-copy-email="hi@ahmadyaseen.com" data-copy-label-default="Email me at" data-copy-label-copied="Email copied">
-                        <span class="contact-email-label">Email me at</span>
-                <span class="contact-email-address">hi@ahmadyaseen.com</span>
-                    </a>
-
-                    <div class="contact-social">
-                        <a href="https://github.com/ahmadkhattak1" target="_blank" rel="noopener noreferrer"
-                            class="social-link cursor-socials" aria-label="GitHub">
-                            <svg viewBox="0 0 24 24" fill="currentColor">
-                                <path
-                                    d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
-                            </svg>
-                        </a>
-                        <a href="https://www.linkedin.com/in/AhmadYKhattak/" target="_blank" rel="noopener noreferrer"
-                            class="social-link cursor-socials" aria-label="LinkedIn">
-                            <svg viewBox="0 0 24 24" fill="currentColor">
-                                <path
-                                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
-                            </svg>
-                        </a>
-                        <a href="https://x.com/AhmadYKhattak" target="_blank" rel="noopener noreferrer"
-                            class="social-link cursor-socials" aria-label="X (Twitter)">
-                            <svg viewBox="0 0 24 24" fill="currentColor">
-                                <path
-                                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
-                            </svg>
-                        </a>
-                    </div>
-
-                    <div class="contact-form-wrapper">
-                        <div class="contact-divider">or send a message</div>
-                        <form name="contact" method="POST" data-netlify="true" class="contact-form">
-                            <input type="hidden" name="form-name" value="contact">
-                            <div class="form-row">
-                                <input type="text" name="name" placeholder="Your name" required>
-                                <input type="email" name="email" placeholder="Your email" required>
-                            </div>
-                            <textarea name="message" placeholder="Your message..." rows="4" required></textarea>
-                            <button type="submit" class="btn btn-primary cursor-sending-message">Send Message</button>
-                        </form>
-                    </div>
-                </div>
+                </form>
             </div>
         </section>
     </main>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <span class="footer-name">Ahmad Yaseen</span>
-                <div class="footer-right">
-                    <a href="/journey.html" class="footer-link cursor-journey">Journey</a>
-                    <a href="/journal.html" class="footer-link cursor-generic-button">Journal</a>
-                    <span class="footer-copyright">Available for work</span>
-                </div>
-            </div>
+    <footer class="foot">
+        <div class="wrap foot-inner">
+            <p>Ahmad Yaseen, Karak, Pakistan</p>
+            <p class="foot-links"><a href="/journey.html">Journey</a></p>
+            <p class="foot-secret">This page has a few secrets.</p>
         </div>
     </footer>
 
-    <!-- Scripts -->
-    <script src="js/home.js" defer></script>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="js/site.js" defer></script>
+    <script type="module" src="js/chip3d.js"></script>
 </body>
 
 </html>
-
-
-

@@ -146,13 +146,6 @@ const JOURNEY_DATA = {
             tags: ["GenAI", "GameDev", "Tools"]
         },
         {
-            name: "Ezmoji",
-            url: "https://ezmoji.ahmadyaseen.com",
-            logo: "public/projects/ezmoji.png",
-            description: "Browser extension for inserting emojis fast with aliases, shortcuts, and quick search.",
-            tags: ["Browser Extension", "Productivity", "Emoji"]
-        },
-        {
             name: "Awesome Downloader",
             url: "https://github.com/Ahmadkhattak1/awesome-downloader",
             logo: "public/projects/awesome-downloader.png",
@@ -372,12 +365,6 @@ const CV_DATA = {
             url: "https://github.com/Ahmadkhattak1/scrapify-extension",
             description: "Google Business Profile data scraper extension for lead collection from search results.",
             tags: ["Chrome Extension", "Scraping", "Lead Gen"]
-        },
-        {
-            name: "Ezmoji",
-            url: "https://ezmoji.ahmadyaseen.com",
-            description: "Browser extension for quick emoji insertion with aliases, shortcuts, and search.",
-            tags: ["Browser Extension", "Productivity"]
         },
         {
             name: "Awesome Downloader",
