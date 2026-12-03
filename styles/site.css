@@ -1377,7 +1377,7 @@ a.build:hover .build-name {
     }
 
     .reach-intro {
-        display: none;
+        font-size: 0.9rem;
     }
 
     .reach-links {
@@ -1586,12 +1586,6 @@ a.build:hover .build-name {
     box-shadow: 0 0 0 3px var(--surface), 0 0 0 5px var(--teal);
 }
 
-@media (max-width: 900px) {
-    .reach-intro {
-        display: none;
-    }
-}
-
 h1,
 h2,
 .beat-text,
@@ -1673,4 +1667,54 @@ h2,
     .beat-title--series {
         font-size: clamp(2.3rem, 10vw, 3.2rem);
     }
+}
+
+/* AYK: hover or tap to see what the initials stand for */
+.initials {
+    position: relative;
+    display: inline-block;
+}
+
+.initials-btn {
+    padding: 0;
+    border: 0;
+    border-bottom: 1.5px dotted var(--teal);
+    background: none;
+    color: var(--ink);
+    font-weight: 600;
+    line-height: 1.2;
+    cursor: help;
+}
+
+.initials-tip {
+    position: absolute;
+    left: 50%;
+    bottom: calc(100% + 10px);
+    z-index: 5;
+    padding: 7px 11px;
+    border: 1px solid var(--teal);
+    border-radius: 10px;
+    background: var(--surface);
+    box-shadow: 0 10px 24px rgba(15, 40, 45, 0.14);
+    color: var(--ink);
+    font-size: 0.82rem;
+    font-weight: 500;
+    white-space: nowrap;
+    opacity: 0;
+    visibility: hidden;
+    transform: translate(-50%, 4px);
+    transition: opacity 160ms ease, transform 160ms ease, visibility 0s linear 160ms;
+}
+
+.initials:hover .initials-tip,
+.initials-btn:focus-visible + .initials-tip,
+.initials.is-open .initials-tip {
+    opacity: 1;
+    visibility: visible;
+    transform: translate(-50%, 0);
+    transition: opacity 160ms ease, transform 160ms ease, visibility 0s linear 0s;
+}
+
+.reach-intro span {
+    max-width: 44ch;
 }

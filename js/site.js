@@ -167,6 +167,24 @@
     var doodleBtn = $('[data-doodle]');
     if (doodleBtn) doodleBtn.addEventListener('click', function () { toast(DOODLE, 7000); });
 
+    /* ---------- AYK initials ---------- */
+    $$('.initials').forEach(function (wrap) {
+        var btn = $('.initials-btn', wrap);
+        btn.addEventListener('click', function (e) {
+            e.stopPropagation();
+            var open = !wrap.classList.contains('is-open');
+            wrap.classList.toggle('is-open', open);
+            btn.setAttribute('aria-expanded', String(open));
+        });
+        doc.addEventListener('click', function () {
+            wrap.classList.remove('is-open');
+            btn.setAttribute('aria-expanded', 'false');
+        });
+        btn.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape') { wrap.classList.remove('is-open'); btn.blur(); }
+        });
+    });
+
     /* ---------- episodes ---------- */
     var track = $('#reel-track');
     var playing = null;
